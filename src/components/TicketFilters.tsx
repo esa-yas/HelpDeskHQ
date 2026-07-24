@@ -1,0 +1,68 @@
+import type { TicketFilters } from '../types'
+import type { User } from '../types'
+import { SearchInput } from './SearchInput'
+
+export function TicketFiltersBar({
+  filters,
+  onChange,
+  agents,
+}: {
+  filters: TicketFilters
+  onChange: (next: TicketFilters) => void
+  agents: User[]
+}) {
+  return (
+    <div className="mb-4 flex flex-wrap items-end gap-3">
+      <SearchInput
+        label="Search tickets"
+        value={filters.query}
+        onChange={(query) => onChange({ ...filters, query })}
+        placeholder="Search subject, customer, or ticket #"
+      />
+      <label className="block">
+        <span className="mb-1 block text-xs font-medium text-slate-500">Status</span>
+        <select
+          value={filters.status}
+          onChange={(e) => onChange({ ...filters, status: e.target.value as TicketFilters['status'] })}
+          className="rounded-md border border-slate-200 bg-white px-2.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+        >
+          <option value="all">All statuses</option>
+          <option value="open">Open</option>
+          <option value="pending">Pending</option>
+          <option value="resolved">Resolved</option>
+          <option value="closed">Closed</option>
+        </select>
+      </label>
+      <label className="block">
+        <span className="mb-1 block text-xs font-medium text-slate-500">Priority</span>
+        <select
+          value={filters.priority}
+          onChange={(e) => onChange({ ...filters, priority: e.target.value as TicketFilters['priority'] })}
+          className="rounded-md border border-slate-200 bg-white px-2.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+        >
+          <option value="all">All priorities</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="urgent">Urgent</option>
+        </select>
+      </label>
+      <label className="block">
+        <span className="mb-1 block text-xs font-medium text-slate-500">Assignee</span>
+        <select
+          value={filters.assigneeId}
+          onChange={(e) => onChange({ ...filters, assigneeId: e.target.value as TicketFilters['assigneeId'] })}
+          className="rounded-md border border-slate-200 bg-white px-2.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+        >
+          <option value="all">Anyone</option>
+          <option value="unassigned">Unassigned</option>
+          {agents.map((agent) => (
+            <option key={agent.id} value={agent.id}>
+              {agent.name}
+            </option>
+          ))}
+        </select>
+      </label>
+    </div>
+  )
+}
