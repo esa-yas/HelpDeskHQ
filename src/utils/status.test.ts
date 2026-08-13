@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { statusLabel, TICKET_STATUSES } from './status'
+import { isDoneStatus, isOpenStatus, statusLabel, TICKET_STATUSES } from './status'
 
 describe('statusLabel', () => {
   it('returns display names', () => {
@@ -9,5 +9,12 @@ describe('statusLabel', () => {
 
   it('lists every status', () => {
     expect(TICKET_STATUSES).toHaveLength(4)
+  })
+
+  it('groups open vs done', () => {
+    expect(isOpenStatus('open')).toBe(true)
+    expect(isOpenStatus('closed')).toBe(false)
+    expect(isDoneStatus('resolved')).toBe(true)
+    expect(isDoneStatus('pending')).toBe(false)
   })
 })
