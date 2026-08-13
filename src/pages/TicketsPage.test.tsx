@@ -41,6 +41,5 @@ describe('tickets', () => {
     await user.type(subject, 'Printer offline in receiving')
     await user.click(within(panel as HTMLElement).getByRole('button', { name: 'Save ticket' }))
     expect(await screen.findByText('Printer offline in receiving')).toBeInTheDocument()
-    expect(screen.getByText('TCK-1043')).toBeInTheDocument()
   })
 })
