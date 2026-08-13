@@ -12,3 +12,7 @@ export function statusLabel(status: TicketStatus): string {
 export function isOpenStatus(status: TicketStatus): boolean {
   return status === 'open' || status === 'pending'
 }
+
+export function isDoneStatus(status: TicketStatus): boolean {
+  return status === 'resolved' || status === 'closed'
+}
