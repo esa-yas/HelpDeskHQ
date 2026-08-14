@@ -8,3 +8,10 @@ export function priorityRank(priority: TicketPriority): number {
   if (priority === 'high') return 3
   return 4
 }
+
+export function priorityLabel(priority: TicketPriority): string {
+  if (priority === 'urgent') return 'Urgent'
+  if (priority === 'high') return 'High'
+  if (priority === 'medium') return 'Medium'
+  return 'Low'
+}
