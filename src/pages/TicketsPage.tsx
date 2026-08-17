@@ -161,7 +161,7 @@ export function TicketsPage() {
                     <Link to={`/tickets/${ticket.id}`} className="font-medium text-brand-700 hover:underline">
                       {ticket.number}
                     </Link>
-                    <div className="text-slate-500">{ticket.subject}</div>
+                    <div className="truncate-2 text-slate-500">{ticket.subject}</div>
                   </td>
                   <td className="px-3 py-2">
                     <div>{customersById[ticket.customerId]?.company}</div>
