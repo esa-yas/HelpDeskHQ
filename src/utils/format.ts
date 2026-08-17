@@ -32,3 +32,7 @@ export function relativeDayLabel(iso: string): string {
   if (diff === 1) return 'Yesterday'
   return date.toLocaleDateString(undefined, { weekday: 'short' })
 }
+
+export function formatTime(iso: string): string {
+  return new Date(iso).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+}
