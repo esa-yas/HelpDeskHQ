@@ -21,3 +21,9 @@ export function dayKey(iso: string): string {
   const day = String(local.getDate()).padStart(2, '0')
   return `${y}-${m}-${day}`
 }
+
+export function startOfDay(date = new Date()): Date {
+  const next = new Date(date)
+  next.setHours(0, 0, 0, 0)
+  return next
+}
