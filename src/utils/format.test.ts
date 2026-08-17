@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { initials } from './format'
+import { initials, formatTime } from './format'
 import { dayKey, lastNDays } from './dates'
 import { canManageTeam, canMutate, roleLabel } from './roles'
 
@@ -7,6 +7,11 @@ describe('format helpers', () => {
   it('builds initials from a full name', () => {
     expect(initials('Maya Chen')).toBe('MC')
     expect(initials('Priya')).toBe('P')
+  })
+
+  it('formats a time of day', () => {
+    const label = formatTime('2026-08-17T15:04:00.000Z')
+    expect(label.length).toBeGreaterThan(3)
   })
 })
 
