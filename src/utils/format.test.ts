@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { initials, formatTime } from './format'
-import { dayKey, lastNDays } from './dates'
+import { dayKey, inLastDays, lastNDays } from './dates'
 import { canManageTeam, canMutate, roleLabel } from './roles'
 
 describe('format helpers', () => {
@@ -19,6 +19,11 @@ describe('dates', () => {
   it('returns seven day buckets', () => {
     expect(lastNDays(7)).toHaveLength(7)
     expect(lastNDays(7)[6].key).toBe(dayKey(new Date().toISOString()))
+  })
+
+  it('detects timestamps in the last n days', () => {
+    expect(inLastDays(new Date().toISOString(), 1)).toBe(true)
+    expect(inLastDays('2019-01-01T00:00:00.000Z', 7)).toBe(false)
   })
 })
 
