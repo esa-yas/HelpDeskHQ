@@ -27,3 +27,9 @@ export function startOfDay(date = new Date()): Date {
   next.setHours(0, 0, 0, 0)
   return next
 }
+
+export function endOfDay(date = new Date()): Date {
+  const next = new Date(date)
+  next.setHours(23, 59, 59, 999)
+  return next
+}
