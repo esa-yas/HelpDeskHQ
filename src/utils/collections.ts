@@ -10,3 +10,13 @@ export function countBy<T>(items: T[], key: (item: T) => string): Record<string,
   })
   return counts
 }
+
+export function groupBy<T>(items: T[], key: (item: T) => string): Record<string, T[]> {
+  const groups: Record<string, T[]> = {}
+  items.forEach((item) => {
+    const k = key(item)
+    groups[k] = groups[k] ?? []
+    groups[k].push(item)
+  })
+  return groups
+}
