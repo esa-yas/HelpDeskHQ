@@ -33,3 +33,7 @@ export function endOfDay(date = new Date()): Date {
   next.setHours(23, 59, 59, 999)
   return next
 }
+
+export function inLastDays(iso: string, days: number, now = Date.now()): boolean {
+  return now - new Date(iso).getTime() <= days * 86400000
+}
