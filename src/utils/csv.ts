@@ -19,3 +19,8 @@ export function downloadCsv(filename: string, csv: string) {
   a.click()
   URL.revokeObjectURL(url)
 }
+
+export function csvFilename(prefix: string, date = new Date()): string {
+  const key = date.toISOString().slice(0, 10)
+  return `${prefix}-${key}.csv`
+}
