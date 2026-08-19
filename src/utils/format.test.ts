@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { initials, formatTime } from './format'
 import { dayKey, inLastDays, lastNDays } from './dates'
-import { canManageTeam, canMutate, roleLabel } from './roles'
+import { canManageTeam, canMutate, isAdmin, isAgent, isViewer, roleLabel } from './roles'
 
 describe('format helpers', () => {
   it('builds initials from a full name', () => {
@@ -35,5 +35,8 @@ describe('roles', () => {
     expect(canManageTeam({ role: 'admin' } as never)).toBe(true)
     expect(canManageTeam({ role: 'agent' } as never)).toBe(false)
     expect(roleLabel(admin.role)).toBe('Admin')
+    expect(isAdmin({ role: 'admin' } as never)).toBe(true)
+    expect(isAgent({ role: 'agent' } as never)).toBe(true)
+    expect(isViewer({ role: 'viewer' } as never)).toBe(true)
   })
 })
