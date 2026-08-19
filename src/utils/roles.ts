@@ -21,3 +21,7 @@ export function isAdmin(user: User | null): boolean {
 export function isAgent(user: User | null): boolean {
   return user?.role === 'agent'
 }
+
+export function isViewer(user: User | null): boolean {
+  return user?.role === 'viewer'
+}
