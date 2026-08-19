@@ -17,3 +17,7 @@ export function roleLabel(role: Role): string {
 export function isAdmin(user: User | null): boolean {
   return user?.role === 'admin'
 }
+
+export function isAgent(user: User | null): boolean {
+  return user?.role === 'agent'
+}
