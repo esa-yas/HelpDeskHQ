@@ -11,7 +11,7 @@ import { TicketFiltersBar } from '../components/TicketFilters'
 import { TicketSlideOver } from '../components/TicketSlideOver'
 import { useStore } from '../store/StoreContext'
 import type { Ticket, TicketFilters } from '../types'
-import { downloadCsv, toCsv } from '../utils/csv'
+import { csvFilename, downloadCsv, toCsv } from '../utils/csv'
 import { formatDate } from '../utils/format'
 import { filterTickets } from '../utils/filters'
 import { canMutate } from '../utils/roles'
@@ -58,7 +58,7 @@ export function TicketsPage() {
       assignee: ticket.assigneeId ? usersById[ticket.assigneeId]?.name ?? '' : '',
       createdAt: ticket.createdAt,
     }))
-    downloadCsv('tickets.csv', toCsv(rows))
+    downloadCsv(csvFilename('tickets'), toCsv(rows))
   }
 
   return (
