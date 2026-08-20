@@ -2,6 +2,7 @@ export type Role = 'admin' | 'agent' | 'viewer'
 
 export type TicketStatus = 'open' | 'pending' | 'resolved' | 'closed'
 export type TicketPriority = 'low' | 'medium' | 'high' | 'urgent'
+export type TicketChannel = 'email' | 'chat' | 'phone' | 'portal'
 
 export type ThemeMode = 'light' | 'dark'
 
