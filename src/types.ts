@@ -31,6 +31,8 @@ export interface Customer {
   company: string
   phone: string
   notes: string
+  industry?: string
+  plan?: string
   createdAt: string
 }
 
