@@ -43,6 +43,9 @@ export interface Ticket {
   priority: TicketPriority
   customerId: string
   assigneeId: string | null
+  channel?: TicketChannel
+  tags?: string[]
+  dueAt?: string | null
   createdAt: string
   updatedAt: string
 }
