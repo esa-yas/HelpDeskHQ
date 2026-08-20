@@ -57,6 +57,7 @@ export interface Comment {
   ticketId: string
   authorId: string
   body: string
+  internal?: boolean
   createdAt: string
 }
 
