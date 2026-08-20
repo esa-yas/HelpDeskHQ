@@ -13,6 +13,7 @@ import { useStore } from '../store/StoreContext'
 import type { Ticket, TicketFilters } from '../types'
 import { csvFilename, downloadCsv, toCsv } from '../utils/csv'
 import { formatDate } from '../utils/format'
+import { pluralize } from '../utils/pluralize'
 import { filterTickets } from '../utils/filters'
 import { canMutate } from '../utils/roles'
 
@@ -65,7 +66,7 @@ export function TicketsPage() {
     <div>
       <PageHeader
         title="Tickets"
-        subtitle={`${visible.length} in this view`}
+        subtitle={`${pluralize(visible.length, 'ticket')} in this view`}
         actions={
           <>
             <button
