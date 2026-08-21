@@ -84,6 +84,7 @@ export interface TicketFilters {
   status: TicketStatus | 'all'
   priority: TicketPriority | 'all'
   assigneeId: string | 'all' | 'unassigned'
+  channel?: TicketChannel | 'all'
 }
 
 export interface Database {
