@@ -11,6 +11,7 @@ export interface NotificationPrefs {
   desktop: boolean
   ticketAssigned: boolean
   dailyDigest: boolean
+  slack?: boolean
 }
 
 export interface User {
