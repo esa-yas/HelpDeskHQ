@@ -22,6 +22,7 @@ const emptyFilters: TicketFilters = {
   status: 'all',
   priority: 'all',
   assigneeId: 'all',
+  channel: 'all',
 }
 
 export function TicketsPage() {
