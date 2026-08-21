@@ -22,6 +22,7 @@ export interface User {
   password: string
   title: string
   theme: ThemeMode
+  timezone?: string
   notificationPrefs: NotificationPrefs
 }
 
