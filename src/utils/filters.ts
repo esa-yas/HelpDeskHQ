@@ -10,6 +10,7 @@ export function filterTickets(
   return tickets.filter((ticket) => {
     if (filters.status !== 'all' && ticket.status !== filters.status) return false
     if (filters.priority !== 'all' && ticket.priority !== filters.priority) return false
+    if (filters.channel && filters.channel !== 'all' && ticket.channel !== filters.channel) return false
     if (filters.assigneeId === 'unassigned' && ticket.assigneeId) return false
     if (
       filters.assigneeId !== 'all' &&
