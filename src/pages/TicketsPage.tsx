@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext'
 import { BulkActionBar } from '../components/BulkActionBar'
 import { EmptyState } from '../components/EmptyState'
+import { Spinner } from '../components/Spinner'
 import { PageHeader } from '../components/PageHeader'
 import { PriorityBadge } from '../components/PriorityBadge'
 import { RoleGate } from '../components/RoleGate'
@@ -109,7 +110,7 @@ export function TicketsPage() {
       ) : null}
 
       {loading ? (
-        <p className="text-sm text-slate-500">Loading tickets…</p>
+        <Spinner label="Loading tickets" />
       ) : visible.length === 0 ? (
         <EmptyState title="No tickets match" body="Try clearing filters or creating a new ticket." />
       ) : (
