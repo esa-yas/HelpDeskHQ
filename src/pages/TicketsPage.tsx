@@ -13,6 +13,8 @@ import { TicketFiltersBar } from '../components/TicketFilters'
 import { TicketSlideOver } from '../components/TicketSlideOver'
 import { useStore } from '../store/StoreContext'
 import type { Ticket, TicketFilters } from '../types'
+import type { TicketSort } from '../utils/sortTickets'
+import { sortTickets } from '../utils/sortTickets'
 import { csvFilename, downloadCsv, toCsv } from '../utils/csv'
 import { formatDate } from '../utils/format'
 import { pluralize } from '../utils/pluralize'
@@ -34,14 +36,15 @@ export function TicketsPage() {
   const [selected, setSelected] = useState<string[]>([])
   const [panel, setPanel] = useState<Ticket | null | 'new'>(null)
   const [loading] = useState(false)
+  const [sort, setSort] = useState<TicketSort>('updated')
 
   const agents = users.filter((u) => u.role !== 'viewer')
   const customersById = Object.fromEntries(customers.map((c) => [c.id, c]))
   const usersById = Object.fromEntries(users.map((u) => [u.id, u]))
 
   const visible = useMemo(
-    () => filterTickets(tickets, filters, customersById, usersById),
-    [tickets, filters, customersById, usersById],
+    () => sortTickets(filterTickets(tickets, filters, customersById, usersById), sort),
+    [tickets, filters, customersById, usersById, sort],
   )
 
   function toggleAll(checked: boolean) {
