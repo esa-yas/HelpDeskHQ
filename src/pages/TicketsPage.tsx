@@ -7,6 +7,7 @@ import { Spinner } from '../components/Spinner'
 import { PageHeader } from '../components/PageHeader'
 import { PriorityBadge } from '../components/PriorityBadge'
 import { RoleGate } from '../components/RoleGate'
+import { ChannelBadge } from '../components/ChannelBadge'
 import { StatusBadge } from '../components/StatusBadge'
 import { TicketFiltersBar } from '../components/TicketFilters'
 import { TicketSlideOver } from '../components/TicketSlideOver'
@@ -132,6 +133,7 @@ export function TicketsPage() {
                 <th className="px-3 py-2 font-medium">Customer</th>
                 <th className="px-3 py-2 font-medium">Status</th>
                 <th className="px-3 py-2 font-medium">Priority</th>
+                <th className="px-3 py-2 font-medium">Channel</th>
                 <th className="px-3 py-2 font-medium">Assignee</th>
                 <th className="px-3 py-2 font-medium">Updated</th>
                 <th className="px-3 py-2 font-medium" />
@@ -165,6 +167,9 @@ export function TicketsPage() {
                   </td>
                   <td className="px-3 py-2">
                     <PriorityBadge priority={ticket.priority} />
+                  </td>
+                  <td className="px-3 py-2">
+                    <ChannelBadge channel={ticket.channel} />
                   </td>
                   <td className="px-3 py-2">{ticket.assigneeId ? usersById[ticket.assigneeId]?.name : 'Unassigned'}</td>
                   <td className="px-3 py-2 text-slate-500">{formatDate(ticket.updatedAt)}</td>
