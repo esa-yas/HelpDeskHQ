@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { Customer, Ticket, TicketPriority, TicketStatus, User } from '../types'
+import type { Customer, Ticket, TicketChannel, TicketPriority, TicketStatus, User } from '../types'
 
 interface TicketFormValues {
   subject: string
@@ -8,6 +8,7 @@ interface TicketFormValues {
   priority: TicketPriority
   customerId: string
   assigneeId: string
+  channel: TicketChannel
 }
 
 export function TicketSlideOver({
@@ -30,6 +31,7 @@ export function TicketSlideOver({
     priority: ticket?.priority ?? 'medium',
     customerId: ticket?.customerId ?? customers[0]?.id ?? '',
     assigneeId: ticket?.assigneeId ?? '',
+    channel: ticket?.channel ?? 'portal',
   })
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState('')
@@ -123,6 +125,19 @@ export function TicketSlideOver({
               </select>
             </label>
           </div>
+          <label className="block">
+            <span className="mb-1 block text-sm font-medium">Channel</span>
+            <select
+              value={values.channel}
+              onChange={(e) => setValues({ ...values, channel: e.target.value as TicketChannel })}
+              className="w-full rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
+            >
+              <option value="email">Email</option>
+              <option value="chat">Chat</option>
+              <option value="phone">Phone</option>
+              <option value="portal">Portal</option>
+            </select>
+          </label>
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Assignee</span>
             <select
