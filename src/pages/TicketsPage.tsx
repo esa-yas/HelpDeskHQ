@@ -95,7 +95,7 @@ export function TicketsPage() {
         }
       />
 
-      <TicketFiltersBar filters={filters} onChange={setFilters} agents={agents} />
+      <TicketFiltersBar filters={filters} onChange={setFilters} agents={agents} sort={sort} onSort={setSort} />
 
       {canMutate(user) ? (
         <BulkActionBar
