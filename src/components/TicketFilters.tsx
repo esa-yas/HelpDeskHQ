@@ -1,14 +1,19 @@
 import type { TicketChannel, TicketFilters, User } from '../types'
+import type { TicketSort } from '../utils/sortTickets'
 import { SearchInput } from './SearchInput'
 
 export function TicketFiltersBar({
   filters,
   onChange,
   agents,
+  sort,
+  onSort,
 }: {
   filters: TicketFilters
   onChange: (next: TicketFilters) => void
   agents: User[]
+  sort: TicketSort
+  onSort: (sort: TicketSort) => void
 }) {
   return (
     <div className="mb-4 flex flex-wrap items-end gap-3">
@@ -74,6 +79,19 @@ export function TicketFiltersBar({
           <option value="chat">Chat</option>
           <option value="phone">Phone</option>
           <option value="portal">Portal</option>
+        </select>
+      </label>
+      <label className="block">
+        <span className="mb-1 block text-xs font-medium text-slate-500">Sort</span>
+        <select
+          value={sort}
+          onChange={(e) => onSort(e.target.value as TicketSort)}
+          className="rounded-md border border-slate-200 bg-white px-2.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+        >
+          <option value="updated">Recently updated</option>
+          <option value="created">Newest</option>
+          <option value="priority">Priority</option>
+          <option value="number">Ticket #</option>
         </select>
       </label>
     </div>
