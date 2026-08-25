@@ -1,5 +1,4 @@
-import type { TicketFilters } from '../types'
-import type { User } from '../types'
+import type { TicketChannel, TicketFilters, User } from '../types'
 import { SearchInput } from './SearchInput'
 
 export function TicketFiltersBar({
@@ -63,6 +62,21 @@ export function TicketFiltersBar({
           ))}
         </select>
       </label>
+      <label className="block">
+        <span className="mb-1 block text-xs font-medium text-slate-500">Channel</span>
+        <select
+          value={filters.channel ?? 'all'}
+          onChange={(e) => onChange({ ...filters, channel: e.target.value as TicketChannel | 'all' })}
+          className="rounded-md border border-slate-200 bg-white px-2.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+        >
+          <option value="all">All channels</option>
+          <option value="email">Email</option>
+          <option value="chat">Chat</option>
+          <option value="phone">Phone</option>
+          <option value="portal">Portal</option>
+        </select>
+      </label>
     </div>
   )
 }
+
