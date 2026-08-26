@@ -211,6 +211,7 @@ export function TicketsPage() {
                   priority: values.priority,
                   customerId: values.customerId,
                   assigneeId: values.assigneeId || null,
+                  channel: values.channel,
                 },
                 user.id,
               )
@@ -224,6 +225,7 @@ export function TicketsPage() {
                   priority: values.priority,
                   customerId: values.customerId,
                   assigneeId: values.assigneeId || null,
+                  channel: values.channel,
                 },
                 user.id,
               )
