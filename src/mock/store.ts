@@ -216,7 +216,7 @@ export async function createTicket(
 
 export async function updateTicket(
   id: string,
-  patch: Partial<Pick<Ticket, 'subject' | 'description' | 'status' | 'priority' | 'customerId' | 'assigneeId'>>,
+  patch: Partial<Pick<Ticket, 'subject' | 'description' | 'status' | 'priority' | 'customerId' | 'assigneeId' | 'channel' | 'tags' | 'dueAt'>>,
   actorId: string,
 ): Promise<Ticket> {
   await delay()
