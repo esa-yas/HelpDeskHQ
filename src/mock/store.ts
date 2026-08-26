@@ -200,6 +200,8 @@ export async function createTicket(
     ...input,
     id: uid('tck'),
     number: nextNumber(),
+    channel: input.channel ?? 'portal',
+    tags: input.tags ?? [],
     createdAt,
     updatedAt: createdAt,
   }
