@@ -5,7 +5,8 @@ import { KPICard } from '../components/KPICard'
 import { PageHeader } from '../components/PageHeader'
 import { StatusDonut } from '../components/StatusDonut'
 import { TicketsBarChart } from '../components/TicketsBarChart'
-import { dayKey, lastNDays } from '../utils/dates'
+import { dayKey, inLastDays, lastNDays } from '../utils/dates'
+import { isOpenStatus } from '../utils/status'
 import type { TicketStatus } from '../types'
 
 export function DashboardPage() {
@@ -13,7 +14,8 @@ export function DashboardPage() {
 
   const open = tickets.filter((t) => t.status === 'open').length
   const pending = tickets.filter((t) => t.status === 'pending').length
-  const unassigned = tickets.filter((t) => !t.assigneeId).length
+  const unassigned = tickets.filter((t) => !t.assigneeId && isOpenStatus(t.status)).length
+  const urgent = tickets.filter((t) => t.priority === 'urgent' && isOpenStatus(t.status)).length
   const weekAgo = Date.now() - 7 * 86400000
   const resolvedWeek = tickets.filter(
     (t) => t.status === 'resolved' && new Date(t.updatedAt).getTime() >= weekAgo,
