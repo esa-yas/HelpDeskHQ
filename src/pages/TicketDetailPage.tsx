@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAuth } from '../auth/AuthContext'
 import { CommentThread } from '../components/CommentThread'
+import { ChannelBadge } from '../components/ChannelBadge'
 import { PriorityBadge } from '../components/PriorityBadge'
+import { TagList } from '../components/TagList'
 import { StatusBadge } from '../components/StatusBadge'
 import { StatusTimeline } from '../components/StatusTimeline'
 import { TicketSlideOver } from '../components/TicketSlideOver'
@@ -52,6 +54,7 @@ export function TicketDetailPage() {
             <div className="mt-2 flex flex-wrap items-center gap-2">
               <StatusBadge status={ticket.status} />
               <PriorityBadge priority={ticket.priority} />
+              <ChannelBadge channel={ticket.channel} />
             </div>
           </div>
           {writable ? (
