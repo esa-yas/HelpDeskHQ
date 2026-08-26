@@ -56,6 +56,9 @@ export function TicketDetailPage() {
               <PriorityBadge priority={ticket.priority} />
               <ChannelBadge channel={ticket.channel} />
             </div>
+            <div className="mt-2">
+              <TagList tags={ticket.tags} />
+            </div>
           </div>
           {writable ? (
             <button
