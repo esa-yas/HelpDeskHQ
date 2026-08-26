@@ -8,6 +8,7 @@ import { PageHeader } from '../components/PageHeader'
 import { PriorityBadge } from '../components/PriorityBadge'
 import { RoleGate } from '../components/RoleGate'
 import { ChannelBadge } from '../components/ChannelBadge'
+import { RelativeTime } from '../components/RelativeTime'
 import { StatusBadge } from '../components/StatusBadge'
 import { TicketFiltersBar } from '../components/TicketFilters'
 import { TicketSlideOver } from '../components/TicketSlideOver'
@@ -175,7 +176,9 @@ export function TicketsPage() {
                     <ChannelBadge channel={ticket.channel} />
                   </td>
                   <td className="px-3 py-2">{ticket.assigneeId ? usersById[ticket.assigneeId]?.name : 'Unassigned'}</td>
-                  <td className="px-3 py-2 text-slate-500">{formatDate(ticket.updatedAt)}</td>
+                  <td className="px-3 py-2 text-slate-500">
+                    <RelativeTime iso={ticket.updatedAt} />
+                  </td>
                   <td className="px-3 py-2 text-right">
                     <RoleGate allow="mutate">
                       <button
