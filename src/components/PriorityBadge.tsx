@@ -1,4 +1,5 @@
 import type { TicketPriority } from '../types'
+import { priorityLabel } from '../utils/priority'
 
 const styles: Record<TicketPriority, string> = {
   low: 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-300',
@@ -10,7 +11,7 @@ const styles: Record<TicketPriority, string> = {
 export function PriorityBadge({ priority }: { priority: TicketPriority }) {
   return (
     <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium capitalize ${styles[priority]}`}>
-      {priority}
+      {priorityLabel(priority)}
     </span>
   )
 }
