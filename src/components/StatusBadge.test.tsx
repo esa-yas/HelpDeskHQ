@@ -6,7 +6,7 @@ import { PriorityBadge } from './PriorityBadge'
 describe('badges', () => {
   it('renders ticket status labels', () => {
     render(<StatusBadge status="open" />)
-    expect(screen.getByText('open')).toBeInTheDocument()
+    expect(screen.getByText('Open')).toBeInTheDocument()
   })
 
   it('renders priority labels', () => {
