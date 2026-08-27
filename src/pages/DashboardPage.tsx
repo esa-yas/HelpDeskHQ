@@ -42,6 +42,7 @@ export function DashboardPage() {
         <KPICard label="Pending" value={pending} hint="Waiting on customer or vendor" />
         <KPICard label="Resolved this week" value={resolvedWeek} />
         <KPICard label="Unassigned" value={unassigned} hint="Sitting in the shared inbox" />
+        <KPICard label="Urgent" value={urgent} hint="Open items that need a same-day look" />
       </div>
       <div className="mb-6 grid gap-4 lg:grid-cols-2">
         <StatusDonut counts={counts} />
