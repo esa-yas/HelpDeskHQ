@@ -17,9 +17,7 @@ export function DashboardPage() {
   const unassigned = tickets.filter((t) => !t.assigneeId && isOpenStatus(t.status)).length
   const urgent = tickets.filter((t) => t.priority === 'urgent' && isOpenStatus(t.status)).length
   const weekAgo = Date.now() - 7 * 86400000
-  const resolvedWeek = tickets.filter(
-    (t) => t.status === 'resolved' && new Date(t.updatedAt).getTime() >= weekAgo,
-  ).length
+  const resolvedWeek = tickets.filter((t) => t.status === 'resolved' && inLastDays(t.updatedAt, 7)).length
 
   const counts = useMemo(() => {
     const next: Record<TicketStatus, number> = { open: 0, pending: 0, resolved: 0, closed: 0 }
