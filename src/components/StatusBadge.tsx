@@ -1,4 +1,5 @@
 import type { TicketStatus } from '../types'
+import { statusLabel } from '../utils/status'
 
 const styles: Record<TicketStatus, string> = {
   open: 'bg-sky-50 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300',
@@ -10,7 +11,7 @@ const styles: Record<TicketStatus, string> = {
 export function StatusBadge({ status }: { status: TicketStatus }) {
   return (
     <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium capitalize ${styles[status]}`}>
-      {status}
+      {statusLabel(status)}
     </span>
   )
 }
