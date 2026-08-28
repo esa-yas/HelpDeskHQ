@@ -3,6 +3,7 @@ import { PriorityBadge } from '../components/PriorityBadge'
 import { StatusBadge } from '../components/StatusBadge'
 import { useStore } from '../store/StoreContext'
 import { formatDate } from '../utils/format'
+import { formatPhone } from '../utils/phone'
 
 export function CustomerDetailPage() {
   const { id } = useParams()
@@ -37,7 +38,7 @@ export function CustomerDetailPage() {
         </div>
         <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm dark:border-slate-800 dark:bg-slate-900">
           <div className="text-xs text-slate-400">Phone</div>
-          <div>{customer.phone || '—'}</div>
+          <div>{customer.phone ? formatPhone(customer.phone) : '—'}</div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm dark:border-slate-800 dark:bg-slate-900">
           <div className="text-xs text-slate-400">Open tickets</div>
