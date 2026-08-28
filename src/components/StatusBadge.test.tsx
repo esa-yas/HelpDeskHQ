@@ -11,6 +11,6 @@ describe('badges', () => {
 
   it('renders priority labels', () => {
     render(<PriorityBadge priority="urgent" />)
-    expect(screen.getByText('urgent')).toBeInTheDocument()
+    expect(screen.getByText('Urgent')).toBeInTheDocument()
   })
 })
