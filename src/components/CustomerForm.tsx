@@ -16,6 +16,8 @@ export function CustomerForm({
     company: customer?.company ?? '',
     phone: customer?.phone ?? '',
     notes: customer?.notes ?? '',
+    industry: customer?.industry ?? '',
+    plan: customer?.plan ?? '',
   })
   const [saving, setSaving] = useState(false)
 
