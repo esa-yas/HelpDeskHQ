@@ -75,6 +75,22 @@ export function CustomerForm({
           className="w-full rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
         />
       </label>
+      <label className="block">
+        <span className="mb-1 block text-sm font-medium">Industry</span>
+        <input
+          value={values.industry}
+          onChange={(e) => setValues({ ...values, industry: e.target.value })}
+          className="w-full rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
+        />
+      </label>
+      <label className="block">
+        <span className="mb-1 block text-sm font-medium">Plan</span>
+        <input
+          value={values.plan}
+          onChange={(e) => setValues({ ...values, plan: e.target.value })}
+          className="w-full rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
+        />
+      </label>
       <div className="flex justify-end gap-2">
         <button type="button" onClick={onCancel} className="rounded-md px-3 py-2 text-sm text-slate-600">
           Cancel
