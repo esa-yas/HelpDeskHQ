@@ -9,6 +9,7 @@ import { useAuth } from '../auth/AuthContext'
 import { useStore } from '../store/StoreContext'
 import type { Customer } from '../types'
 import { formatDate } from '../utils/format'
+import { ConfirmDialog } from '../components/ConfirmDialog'
 import { canMutate } from '../utils/roles'
 
 export function CustomersPage() {
@@ -16,6 +17,7 @@ export function CustomersPage() {
   const { customers, tickets, createCustomer, updateCustomer, deleteCustomer } = useStore()
   const [query, setQuery] = useState('')
   const [editing, setEditing] = useState<Customer | null | 'new'>(null)
+  const [pendingDelete, setPendingDelete] = useState<Customer | null>(null)
 
   const visible = customers.filter((c) => {
     const q = query.toLowerCase()
@@ -99,7 +101,7 @@ export function CustomersPage() {
                           </button>
                           <button
                             type="button"
-                            onClick={() => deleteCustomer(customer.id)}
+                            onClick={() => setPendingDelete(customer)}
                             className="text-xs font-medium text-rose-600"
                           >
                             Delete
@@ -114,6 +116,19 @@ export function CustomersPage() {
           </table>
         </div>
       )}
+      {pendingDelete ? (
+        <ConfirmDialog
+          title="Delete contact"
+          body={`Remove ${pendingDelete.name} and their tickets from the workspace?`}
+          confirmLabel="Delete"
+          onCancel={() => setPendingDelete(null)}
+          onConfirm={() => {
+            deleteCustomer(pendingDelete.id)
+            setPendingDelete(null)
+          }}
+        />
+      ) : null}
     </div>
   )
 }
+
