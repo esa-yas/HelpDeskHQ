@@ -31,7 +31,7 @@ export function Header() {
           <Avatar name={user?.name ?? 'User'} />
           <div className="hidden sm:block">
             <div className="text-sm font-medium text-slate-800 dark:text-slate-100">{user?.name}</div>
-            <div className="text-[11px] capitalize text-slate-500">{user?.role}</div>
+            <div className="text-[11px] capitalize text-slate-500">{user?.role} · {user?.email}</div>
           </div>
         </div>
         <button
