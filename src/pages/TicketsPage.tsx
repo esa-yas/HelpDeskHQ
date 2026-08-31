@@ -64,6 +64,7 @@ export function TicketsPage() {
       priority: ticket.priority,
       customer: customersById[ticket.customerId]?.company ?? '',
       assignee: ticket.assigneeId ? usersById[ticket.assigneeId]?.name ?? '' : '',
+      channel: ticket.channel ?? '',
       createdAt: ticket.createdAt,
     }))
     downloadCsv(csvFilename('tickets'), toCsv(rows))
