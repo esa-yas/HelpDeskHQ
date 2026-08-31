@@ -41,7 +41,7 @@ export function LoginPage() {
           </span>
           <div>
             <h1 className="text-lg font-semibold text-slate-900 dark:text-white">HelpDeskHQ</h1>
-            <p className="text-sm text-slate-500">Sign in to the support workspace</p>
+            <p className="text-sm text-slate-500">Sign in to triage tickets and customers</p>
           </div>
         </div>
         <form onSubmit={submit} className="space-y-4">
