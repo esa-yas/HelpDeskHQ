@@ -117,6 +117,14 @@ export function SettingsPage() {
           />
           Daily digest
         </label>
+        <label className="mt-2 flex items-center gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={Boolean(prefs.slack)}
+            onChange={(e) => savePrefs({ ...prefs, slack: e.target.checked })}
+          />
+          Slack alerts
+        </label>
       </div>
     </div>
   )
