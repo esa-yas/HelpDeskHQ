@@ -33,7 +33,7 @@ export function DashboardPage() {
 
   return (
     <div>
-      <PageHeader title="Dashboard" subtitle="Queue health for the support workspace" />
+      <PageHeader title="Dashboard" subtitle="Live queue health across open work" />
       <div className="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
         <KPICard label="Open" value={open} hint="Needs a first response or follow-up" />
         <KPICard label="Pending" value={pending} hint="Waiting on customer or vendor" />
