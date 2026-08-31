@@ -11,7 +11,7 @@ export function SettingsPage() {
   const [name, setName] = useState(user?.name ?? '')
   const [email, setEmail] = useState(user?.email ?? '')
   const [prefs, setPrefs] = useState<NotificationPrefs>(
-    user?.notificationPrefs ?? { email: true, desktop: false, ticketAssigned: true, dailyDigest: false },
+    user?.notificationPrefs ?? { email: true, desktop: false, ticketAssigned: true, dailyDigest: false, slack: false },
   )
   const [saved, setSaved] = useState(false)
 
