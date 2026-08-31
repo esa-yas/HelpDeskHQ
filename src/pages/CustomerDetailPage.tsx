@@ -44,6 +44,14 @@ export function CustomerDetailPage() {
           <div className="text-xs text-slate-400">Open tickets</div>
           <div>{linked.filter((t) => t.status === 'open' || t.status === 'pending').length}</div>
         </div>
+        <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="text-xs text-slate-400">Industry</div>
+          <div>{customer.industry || '—'}</div>
+        </div>
+        <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="text-xs text-slate-400">Plan</div>
+          <div>{customer.plan || '—'}</div>
+        </div>
       </div>
       {customer.notes ? (
         <p className="mt-4 rounded-xl border border-slate-200 bg-white p-4 text-sm dark:border-slate-800 dark:bg-slate-900">
