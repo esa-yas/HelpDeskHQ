@@ -28,7 +28,7 @@ export function SettingsPage() {
 
   return (
     <div className="max-w-2xl">
-      <PageHeader title="Settings" subtitle="Profile, appearance, and notification preferences" />
+      <PageHeader title="Settings" subtitle="Your profile, theme, and notification preferences" />
       <form
         onSubmit={saveProfile}
         className="mb-6 space-y-3 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900"
