@@ -15,7 +15,7 @@ export function TeamPage() {
     <div>
       <PageHeader
         title="Team"
-        subtitle="Admins can invite agents and change roles"
+        subtitle="Invite agents, change roles, and watch open load"
         actions={
           <button
             type="button"
