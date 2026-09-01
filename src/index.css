@@ -56,3 +56,7 @@ button {
 html.dark .scrollbar-thin::-webkit-scrollbar-thumb {
   background: #334155;
 }
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
