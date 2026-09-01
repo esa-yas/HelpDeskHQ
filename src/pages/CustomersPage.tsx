@@ -33,7 +33,7 @@ export function CustomersPage() {
     <div>
       <PageHeader
         title="Customers"
-        subtitle="Contacts linked to support tickets"
+        subtitle="Companies and people linked to tickets"
         actions={
           <RoleGate allow="mutate">
             <button
