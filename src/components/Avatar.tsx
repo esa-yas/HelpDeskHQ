@@ -8,7 +8,7 @@ export function Avatar({ name, size = 'sm' }: { name: string; size?: 'sm' | 'md'
     .join('')
   return (
     <span
-      className={`inline-flex ${dim} items-center justify-center rounded-full bg-brand-700 font-semibold text-white`}
+      className={`inline-flex ${dim} items-center justify-center rounded-full bg-brand-700 font-semibold text-white ring-2 ring-white dark:ring-slate-900`}
     >
       {initials}
     </span>
