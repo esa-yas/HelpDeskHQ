@@ -68,3 +68,11 @@ html.dark .scrollbar-thin::-webkit-scrollbar-thumb {
   padding: 0.125rem 0.5rem;
   font-size: 0.75rem;
 }
+
+.surface-muted {
+  background: #f8fafc;
+}
+
+html.dark .surface-muted {
+  background: #0f172a;
+}
