@@ -76,3 +76,7 @@ html.dark .scrollbar-thin::-webkit-scrollbar-thumb {
 html.dark .surface-muted {
   background: #0f172a;
 }
+
+.shadow-soft {
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
