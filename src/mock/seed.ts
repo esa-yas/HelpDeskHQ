@@ -183,6 +183,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1040',
+      channel: 'email',
       number: 'TCK-1040',
       subject: 'Invoice still shows last month’s seats',
       description: 'We downgraded from 42 to 30 seats on the 3rd but the draft invoice still bills 42.',
