@@ -170,6 +170,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1041',
+      channel: 'portal',
       number: 'TCK-1041',
       subject: 'Cannot export campaign report to CSV',
       description: 'Export starts then fails with a generic 500. Happens on reports larger than 10k rows.',
