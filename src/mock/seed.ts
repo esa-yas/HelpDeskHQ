@@ -20,6 +20,7 @@ const defaultPrefs = {
   desktop: false,
   ticketAssigned: true,
   dailyDigest: false,
+  slack: false,
 }
 
 export const DEMO_PASSWORD = 'desk123'
