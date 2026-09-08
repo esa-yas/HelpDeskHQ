@@ -157,6 +157,7 @@ export function createSeed(): Database {
   const tickets: Ticket[] = [
     {
       id: 'tck-1042',
+      channel: 'email',
       number: 'TCK-1042',
       subject: 'SSO login loop after Okta update',
       description: 'Users in the finance group bounce between Okta and the app after the latest IdP certificate rotation.',
