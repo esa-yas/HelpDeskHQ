@@ -209,6 +209,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1038',
+      channel: 'email',
       number: 'TCK-1038',
       subject: 'Need audit log for document downloads',
       description: 'Counsel asked for a 90-day download history before the discovery deadline.',
