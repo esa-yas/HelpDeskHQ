@@ -23,7 +23,7 @@ export function ActivityTable({ activities, users }: { activities: Activity[]; u
             <tr key={row.id} className="border-t border-slate-100 dark:border-slate-800">
               <td className="px-4 py-2 text-slate-500">{formatDateTime(row.createdAt)}</td>
               <td className="px-4 py-2">{byId[row.actorId]?.name ?? 'Unknown'}</td>
-              <td className="px-4 py-2 text-slate-700 dark:text-slate-300">{row.message}</td>
+              <td className="px-4 py-2 truncate-2 text-slate-700 dark:text-slate-300">{row.message}</td>
             </tr>
           ))}
         </tbody>
