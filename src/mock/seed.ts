@@ -196,6 +196,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1039',
+      channel: 'chat',
       number: 'TCK-1039',
       subject: 'PHI field visible in shared dashboard',
       description: 'A saved view on the clinic board is exposing patient initials to a contractor role.',
