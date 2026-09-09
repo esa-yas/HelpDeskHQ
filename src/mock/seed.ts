@@ -261,6 +261,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1034',
+      channel: 'email',
       number: 'TCK-1034',
       subject: 'Webhook retries hitting the same endpoint twice',
       description: 'Payment captured events are delivered twice about 8% of the time.',
