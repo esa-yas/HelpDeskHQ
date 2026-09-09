@@ -274,6 +274,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1033',
+      channel: 'email',
       number: 'TCK-1033',
       subject: 'Add a second billing contact',
       description: 'Please add finance@oakandiron.com as a CC on invoices going forward.',
