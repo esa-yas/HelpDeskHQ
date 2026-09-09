@@ -248,6 +248,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1035',
+      channel: 'chat',
       number: 'TCK-1035',
       subject: 'Dark mode contrast on ticket table',
       description: 'Priority chips are almost unreadable on the navy theme we rolled out last week.',
