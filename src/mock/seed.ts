@@ -222,6 +222,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1037',
+      channel: 'phone',
       number: 'TCK-1037',
       subject: 'Warehouse barcode scanner pairing fails',
       description: 'Handhelds on firmware 4.2 never complete Bluetooth pairing in the receiving app.',
