@@ -235,6 +235,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1036',
+      channel: 'portal',
       number: 'TCK-1036',
       subject: 'Onboarding checklist stuck at “Verify domain”',
       description: 'DNS TXT record has been live for 36 hours but the wizard still says unverified.',
