@@ -287,6 +287,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1032',
+      channel: 'portal',
       number: 'TCK-1032',
       subject: 'Saved search lost after weekend deploy',
       description: 'The “Enterprise churn risk” view is gone for two analysts.',
