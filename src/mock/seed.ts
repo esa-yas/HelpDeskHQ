@@ -313,6 +313,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1030',
+      channel: 'chat',
       number: 'TCK-1030',
       subject: 'Mobile app crash on iOS 18.5',
       description: 'Crash on the ticket reply screen when attaching more than one photo.',
