@@ -339,6 +339,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1028',
+      channel: 'phone',
       number: 'TCK-1028',
       subject: 'Showroom kiosk showing stale inventory',
       description: 'Cache looks stuck; counts are 6 hours behind the warehouse feed.',
