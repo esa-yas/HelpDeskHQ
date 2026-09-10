@@ -391,6 +391,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1024',
+      channel: 'chat',
       number: 'TCK-1024',
       subject: 'Training environment refresh request',
       description: 'Please clone prod (minus PHI) into train-02 before Monday’s new-hire session.',
