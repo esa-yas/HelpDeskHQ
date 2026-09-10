@@ -326,6 +326,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1029',
+      channel: 'email',
       number: 'TCK-1029',
       subject: 'Need custom retention for legal holds',
       description: 'We have to freeze four matters and cannot rely on the default 365-day purge.',
