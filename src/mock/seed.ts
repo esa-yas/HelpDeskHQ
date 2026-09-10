@@ -352,6 +352,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1027',
+      channel: 'email',
       number: 'TCK-1027',
       subject: 'Password reset emails going to spam',
       description: 'Gmail is tagging reset mail from notify@ as promotions/spam.',
