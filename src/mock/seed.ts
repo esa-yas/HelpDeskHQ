@@ -378,6 +378,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1025',
+      channel: 'email',
       number: 'TCK-1025',
       subject: 'Chargeback packet missing settlement IDs',
       description: 'Two Visa cases need the original settlement reference to respond in time.',
