@@ -404,6 +404,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1023',
+      channel: 'portal',
       number: 'TCK-1023',
       subject: 'CSV import mapping swapped first/last name',
       description: 'The last contact import put last names into the first-name column for 180 records.',
