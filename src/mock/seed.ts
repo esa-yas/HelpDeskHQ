@@ -171,6 +171,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1041',
+      tags: ['export', 'reports'],
       channel: 'portal',
       number: 'TCK-1041',
       subject: 'Cannot export campaign report to CSV',
