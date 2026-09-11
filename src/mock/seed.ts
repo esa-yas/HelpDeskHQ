@@ -157,6 +157,7 @@ export function createSeed(): Database {
   const tickets: Ticket[] = [
     {
       id: 'tck-1042',
+      tags: ['sso', 'auth'],
       channel: 'email',
       number: 'TCK-1042',
       subject: 'SSO login loop after Okta update',
