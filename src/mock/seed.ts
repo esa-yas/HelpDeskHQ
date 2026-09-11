@@ -369,6 +369,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1026',
+      tags: ['onboarding'],
       channel: 'portal',
       number: 'TCK-1026',
       subject: 'Seat invite never arrives for new analyst',
