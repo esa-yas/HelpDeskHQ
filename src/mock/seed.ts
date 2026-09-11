@@ -316,6 +316,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1030',
+      tags: ['mobile', 'ios'],
       channel: 'chat',
       number: 'TCK-1030',
       subject: 'Mobile app crash on iOS 18.5',
