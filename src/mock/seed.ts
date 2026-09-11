@@ -264,6 +264,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1034',
+      tags: ['webhooks'],
       channel: 'email',
       number: 'TCK-1034',
       subject: 'Webhook retries hitting the same endpoint twice',
