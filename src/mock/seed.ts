@@ -126,6 +126,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-pinnacle',
+      industry: 'Legal',
+      plan: 'Enterprise',
       name: 'Rachel Kim',
       email: 'rk@pinnaclelegal.com',
       company: 'Pinnacle Legal',
