@@ -104,6 +104,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-lumen',
+      industry: 'Healthcare',
+      plan: 'Enterprise',
       name: 'Amira Cole',
       email: 'amira.cole@lumenhealth.org',
       company: 'Lumen Health',
