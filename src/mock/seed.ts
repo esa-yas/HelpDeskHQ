@@ -331,6 +331,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1029',
+      tags: ['legal-hold'],
       channel: 'email',
       number: 'TCK-1029',
       subject: 'Need custom retention for legal holds',
