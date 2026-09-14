@@ -82,6 +82,8 @@ export function createSeed(): Database {
   const customers: Customer[] = [
     {
       id: 'cus-northstar',
+      industry: 'Analytics',
+      plan: 'Enterprise',
       name: 'Elena Vasquez',
       email: 'elena@northstar-analytics.com',
       company: 'Northstar Analytics',
