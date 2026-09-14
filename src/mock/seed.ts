@@ -304,6 +304,7 @@ export function createSeed(): Database {
     },
     {
       id: 'tck-1031',
+      tags: ['api', 'limits'],
       channel: 'email',
       number: 'TCK-1031',
       subject: 'API rate limit too low for nightly sync',
