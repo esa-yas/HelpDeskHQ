@@ -115,6 +115,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-brightline',
+      industry: 'Media',
+      plan: 'Growth',
       name: 'Sam Okonkwo',
       email: 'sam@brightlinemedia.io',
       company: 'Brightline Media',
