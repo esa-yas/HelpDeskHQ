@@ -93,6 +93,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-harbor',
+      industry: 'Logistics',
+      plan: 'Growth',
       name: 'Tom Brennan',
       email: 'tom.brennan@harborfreight.co',
       company: 'Harbor Freight Co',
