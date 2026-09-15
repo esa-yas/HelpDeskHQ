@@ -137,6 +137,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-oak',
+      industry: 'Retail',
+      plan: 'Starter',
       name: 'Chris Delgado',
       email: 'chris@oakandiron.com',
       company: 'Oak & Iron Furniture',
