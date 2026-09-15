@@ -29,6 +29,7 @@ export function createSeed(): Database {
   const users: User[] = [
     {
       id: 'usr-maya',
+      timezone: 'America/Los_Angeles',
       name: 'Maya Chen',
       email: 'maya@helpdeskhq.com',
       role: 'admin',
