@@ -62,6 +62,7 @@ export function createSeed(): Database {
     },
     {
       id: 'usr-alex',
+      timezone: 'America/Los_Angeles',
       name: 'Alex Rivera',
       email: 'alex@helpdeskhq.com',
       role: 'agent',
