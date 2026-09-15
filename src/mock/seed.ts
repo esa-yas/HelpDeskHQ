@@ -159,6 +159,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-fieldwork',
+      industry: 'Research',
+      plan: 'Starter',
       name: 'Owen McCarthy',
       email: 'owen@fieldworklabs.com',
       company: 'Fieldwork Labs',
