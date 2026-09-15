@@ -40,6 +40,7 @@ export function createSeed(): Database {
     },
     {
       id: 'usr-jordan',
+      timezone: 'America/Chicago',
       name: 'Jordan Hale',
       email: 'jordan@helpdeskhq.com',
       role: 'agent',
