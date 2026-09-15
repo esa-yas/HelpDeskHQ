@@ -148,6 +148,8 @@ export function createSeed(): Database {
     },
     {
       id: 'cus-vesper',
+      industry: 'Fintech',
+      plan: 'Enterprise',
       name: 'Nina Patel',
       email: 'nina.patel@vesperpay.com',
       company: 'Vesper Payments',
