@@ -51,6 +51,7 @@ export function createSeed(): Database {
     },
     {
       id: 'usr-priya',
+      timezone: 'America/New_York',
       name: 'Priya Shah',
       email: 'priya@helpdeskhq.com',
       role: 'viewer',
