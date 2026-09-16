@@ -115,6 +115,17 @@ export function createSeed(): Database {
       timezone: 'America/Los_Angeles',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-harper',
+      name: 'Harper Quinn',
+      email: 'harper@helpdeskhq.com',
+      role: 'agent',
+      password: DEMO_PASSWORD,
+      title: 'Weekend Coverage',
+      theme: 'light',
+      timezone: 'America/Denver',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
