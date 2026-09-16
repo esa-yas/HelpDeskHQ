@@ -104,6 +104,17 @@ export function createSeed(): Database {
       timezone: 'America/Chicago',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-devon',
+      name: 'Devon Park',
+      email: 'devon@helpdeskhq.com',
+      role: 'viewer',
+      password: DEMO_PASSWORD,
+      title: 'CSM',
+      theme: 'light',
+      timezone: 'America/Los_Angeles',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
