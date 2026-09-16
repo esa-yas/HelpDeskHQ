@@ -126,6 +126,17 @@ export function createSeed(): Database {
       timezone: 'America/Denver',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-nate',
+      name: 'Nate Okoye',
+      email: 'nate@helpdeskhq.com',
+      role: 'admin',
+      password: DEMO_PASSWORD,
+      title: 'Ops Manager',
+      theme: 'light',
+      timezone: 'America/New_York',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
