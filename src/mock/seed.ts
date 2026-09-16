@@ -93,6 +93,17 @@ export function createSeed(): Database {
       timezone: 'America/New_York',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-sasha',
+      name: 'Sasha Idris',
+      email: 'sasha@helpdeskhq.com',
+      role: 'agent',
+      password: DEMO_PASSWORD,
+      title: 'Billing Specialist',
+      theme: 'light',
+      timezone: 'America/Chicago',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
