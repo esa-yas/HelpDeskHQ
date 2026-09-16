@@ -82,6 +82,17 @@ export function createSeed(): Database {
       theme: 'light',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-rowan',
+      name: 'Rowan Blake',
+      email: 'rowan@helpdeskhq.com',
+      role: 'agent',
+      password: DEMO_PASSWORD,
+      title: 'Tier 2 Agent',
+      theme: 'light',
+      timezone: 'America/New_York',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
