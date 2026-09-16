@@ -73,6 +73,7 @@ export function createSeed(): Database {
     },
     {
       id: 'usr-casey',
+      timezone: 'America/Denver',
       name: 'Casey Nguyen',
       email: 'casey@helpdeskhq.com',
       role: 'agent',
