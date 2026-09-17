@@ -159,6 +159,17 @@ export function createSeed(): Database {
       timezone: 'America/Los_Angeles',
       notificationPrefs: { ...defaultPrefs },
     },
+    {
+      id: 'usr-gwen',
+      name: 'Gwen Patel',
+      email: 'gwen@helpdeskhq.com',
+      role: 'agent',
+      password: DEMO_PASSWORD,
+      title: 'On-call',
+      theme: 'light',
+      timezone: 'America/Chicago',
+      notificationPrefs: { ...defaultPrefs },
+    },
   ]
 
   const customers: Customer[] = [
