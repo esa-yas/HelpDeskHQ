@@ -272,6 +272,17 @@ export function createSeed(): Database {
       notes: "Peak season in Q4.",
       createdAt: daysAgo(41, 10, 18),
     },
+    {
+      id: 'cus-cobalt',
+      industry: 'Energy',
+      plan: 'Enterprise',
+      name: "Marcus Hale",
+      email: 'marcus@cobaltenergy.io',
+      company: "Cobalt Energy",
+      phone: '713-555-0144',
+      notes: "Prefers phone for outages.",
+      createdAt: daysAgo(38, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
