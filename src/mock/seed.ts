@@ -294,6 +294,17 @@ export function createSeed(): Database {
       notes: "FERPA-sensitive.",
       createdAt: daysAgo(34, 10, 18),
     },
+    {
+      id: 'cus-ripple',
+      industry: 'Ecommerce',
+      plan: 'Starter',
+      name: "Ben Ortiz",
+      email: 'ben@ripplecommerce.com',
+      company: "Ripple Commerce",
+      phone: '415-555-0190',
+      notes: "High ticket volume on Mondays.",
+      createdAt: daysAgo(29, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
