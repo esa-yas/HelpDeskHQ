@@ -305,6 +305,17 @@ export function createSeed(): Database {
       notes: "High ticket volume on Mondays.",
       createdAt: daysAgo(29, 10, 18),
     },
+    {
+      id: 'cus-nimbus',
+      industry: 'Climate',
+      plan: 'Growth',
+      name: "Keiko Mori",
+      email: 'keiko@nimbusweather.co',
+      company: "Nimbus Weather",
+      phone: '206-555-0118',
+      notes: "API customer.",
+      createdAt: daysAgo(26, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
