@@ -261,6 +261,17 @@ export function createSeed(): Database {
       notes: 'Startup plan. Very responsive in Slack.',
       createdAt: daysAgo(12, 15, 44),
     },
+    {
+      id: 'cus-atlas',
+      industry: 'Logistics',
+      plan: 'Growth',
+      name: "Ivy Chen",
+      email: 'ivy@atlasfreight.com',
+      company: "Atlas Freight",
+      phone: '404-555-0180',
+      notes: "Peak season in Q4.",
+      createdAt: daysAgo(41, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
