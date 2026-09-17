@@ -283,6 +283,17 @@ export function createSeed(): Database {
       notes: "Prefers phone for outages.",
       createdAt: daysAgo(38, 10, 18),
     },
+    {
+      id: 'cus-meadow',
+      industry: 'Education',
+      plan: 'Growth',
+      name: "Tara Singh",
+      email: 'tara@meadowschools.org',
+      company: "Meadow Schools",
+      phone: '512-555-0172',
+      notes: "FERPA-sensitive.",
+      createdAt: daysAgo(34, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
