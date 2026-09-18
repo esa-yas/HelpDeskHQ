@@ -360,6 +360,17 @@ export function createSeed(): Database {
       notes: "Regulated. Escalate fraud.",
       createdAt: daysAgo(17, 10, 18),
     },
+    {
+      id: 'cus-pine',
+      industry: 'Retail',
+      plan: 'Starter',
+      name: "Chris Young",
+      email: 'chris.y@pineandco.com',
+      company: "Pine & Co",
+      phone: '503-555-0191',
+      notes: "Retail pop-ups.",
+      createdAt: daysAgo(16, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
