@@ -349,6 +349,17 @@ export function createSeed(): Database {
       notes: "AI research group.",
       createdAt: daysAgo(19, 10, 18),
     },
+    {
+      id: 'cus-sable',
+      industry: 'Banking',
+      plan: 'Enterprise',
+      name: "Nora Ellis",
+      email: 'nora@sablebank.com',
+      company: "Sable Bank",
+      phone: '212-555-0184',
+      notes: "Regulated. Escalate fraud.",
+      createdAt: daysAgo(17, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
