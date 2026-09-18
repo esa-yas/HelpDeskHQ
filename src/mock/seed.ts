@@ -338,6 +338,17 @@ export function createSeed(): Database {
       notes: "Creative studio, small seat count.",
       createdAt: daysAgo(21, 10, 18),
     },
+    {
+      id: 'cus-harbor2',
+      industry: 'Research',
+      plan: 'Growth',
+      name: "Paul Nguyen",
+      email: 'paul@redwoodlabs.ai',
+      company: "Redwood Labs",
+      phone: '650-555-0155',
+      notes: "AI research group.",
+      createdAt: daysAgo(19, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
