@@ -371,6 +371,17 @@ export function createSeed(): Database {
       notes: "Retail pop-ups.",
       createdAt: daysAgo(16, 10, 18),
     },
+    {
+      id: 'cus-orbit',
+      industry: 'Travel',
+      plan: 'Growth',
+      name: "Amina Farah",
+      email: 'amina@orbittravel.io',
+      company: "Orbit Travel",
+      phone: '617-555-0138',
+      notes: "Seasonal spikes.",
+      createdAt: daysAgo(15, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
