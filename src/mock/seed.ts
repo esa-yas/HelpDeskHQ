@@ -316,6 +316,17 @@ export function createSeed(): Database {
       notes: "API customer.",
       createdAt: daysAgo(26, 10, 18),
     },
+    {
+      id: 'cus-hearth',
+      industry: 'Insurance',
+      plan: 'Enterprise',
+      name: "Owen Blake",
+      email: 'owen.b@hearthinsurance.com',
+      company: "Hearth Insurance",
+      phone: '312-555-0160',
+      notes: "Needs audit trails.",
+      createdAt: daysAgo(24, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
