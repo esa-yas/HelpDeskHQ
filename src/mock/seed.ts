@@ -327,6 +327,17 @@ export function createSeed(): Database {
       notes: "Needs audit trails.",
       createdAt: daysAgo(24, 10, 18),
     },
+    {
+      id: 'cus-quartz',
+      industry: 'Design',
+      plan: 'Starter',
+      name: "Dina Alvarez",
+      email: 'dina@quartzdesign.studio',
+      company: "Quartz Design",
+      phone: '323-555-0129',
+      notes: "Creative studio, small seat count.",
+      createdAt: daysAgo(21, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
