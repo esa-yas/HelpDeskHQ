@@ -382,6 +382,17 @@ export function createSeed(): Database {
       notes: "Seasonal spikes.",
       createdAt: daysAgo(15, 10, 18),
     },
+    {
+      id: 'cus-brick',
+      industry: 'Real Estate',
+      plan: 'Growth',
+      name: "Leo Schmidt",
+      email: 'leo@brickandbeam.com',
+      company: "Brick & Beam",
+      phone: '718-555-0174',
+      notes: "Property ops.",
+      createdAt: daysAgo(14, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
