@@ -415,6 +415,17 @@ export function createSeed(): Database {
       notes: "Warehouse scanners.",
       createdAt: daysAgo(12, 10, 18),
     },
+    {
+      id: 'cus-lumen2',
+      industry: 'Legal',
+      plan: 'Enterprise',
+      name: "James Wu",
+      email: 'james@northwindlegal.com',
+      company: "Northwind Legal",
+      phone: '202-555-0147',
+      notes: "eDiscovery heavy.",
+      createdAt: daysAgo(11, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
