@@ -404,6 +404,17 @@ export function createSeed(): Database {
       notes: "Usage-based billing questions.",
       createdAt: daysAgo(13, 10, 18),
     },
+    {
+      id: 'cus-cinder',
+      industry: 'Food',
+      plan: 'Starter',
+      name: "Holly Grant",
+      email: 'holly@cinderfoods.com',
+      company: "Cinder Foods",
+      phone: '415-555-0168',
+      notes: "Warehouse scanners.",
+      createdAt: daysAgo(12, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
