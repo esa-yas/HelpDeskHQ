@@ -437,6 +437,17 @@ export function createSeed(): Database {
       notes: "HIPAA BAA on file.",
       createdAt: daysAgo(10, 10, 18),
     },
+    {
+      id: 'cus-amber',
+      industry: 'Media',
+      plan: 'Starter',
+      name: "Nick Daly",
+      email: 'nick@ambermedia.tv',
+      company: "Amber Media",
+      phone: '310-555-0112',
+      notes: "Campaign launches Fridays.",
+      createdAt: daysAgo(9, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
