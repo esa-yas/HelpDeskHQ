@@ -426,6 +426,17 @@ export function createSeed(): Database {
       notes: "eDiscovery heavy.",
       createdAt: daysAgo(11, 10, 18),
     },
+    {
+      id: 'cus-kite',
+      industry: 'Healthcare',
+      plan: 'Growth',
+      name: "Sofia Rossi",
+      email: 'sofia@kitehealth.app',
+      company: "Kite Health",
+      phone: '617-555-0199',
+      notes: "HIPAA BAA on file.",
+      createdAt: daysAgo(10, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
