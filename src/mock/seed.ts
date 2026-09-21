@@ -448,6 +448,17 @@ export function createSeed(): Database {
       notes: "Campaign launches Fridays.",
       createdAt: daysAgo(9, 10, 18),
     },
+    {
+      id: 'cus-drift',
+      industry: 'Fintech',
+      plan: 'Enterprise',
+      name: "Elena Cho",
+      email: 'elena.cho@driftpay.com',
+      company: "Drift Pay",
+      phone: '646-555-0183',
+      notes: "PSP integrations.",
+      createdAt: daysAgo(8, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
