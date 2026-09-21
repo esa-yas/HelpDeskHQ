@@ -459,6 +459,17 @@ export function createSeed(): Database {
       notes: "PSP integrations.",
       createdAt: daysAgo(8, 10, 18),
     },
+    {
+      id: 'cus-willow',
+      industry: 'Nonprofit',
+      plan: 'Starter',
+      name: "Tom Hughes",
+      email: 'tom@willowcivic.org',
+      company: "Willow Civic",
+      phone: '215-555-0150',
+      notes: "Nonprofit billing.",
+      createdAt: daysAgo(7, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
