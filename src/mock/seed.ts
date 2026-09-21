@@ -393,6 +393,17 @@ export function createSeed(): Database {
       notes: "Property ops.",
       createdAt: daysAgo(14, 10, 18),
     },
+    {
+      id: 'cus-pulse',
+      industry: 'SaaS',
+      plan: 'Enterprise',
+      name: "Ravi Mehta",
+      email: 'ravi@pulsemetrics.com',
+      company: "Pulse Metrics",
+      phone: '408-555-0122',
+      notes: "Usage-based billing questions.",
+      createdAt: daysAgo(13, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
