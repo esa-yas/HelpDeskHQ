@@ -481,6 +481,17 @@ export function createSeed(): Database {
       notes: "SKU catalog issues.",
       createdAt: daysAgo(6, 10, 18),
     },
+    {
+      id: 'cus-canyon',
+      industry: 'Transport',
+      plan: 'Starter',
+      name: "Alex Kim",
+      email: 'alex.k@canyonride.com',
+      company: "Canyon Ride",
+      phone: '720-555-0179',
+      notes: "Mobile tickets from drivers.",
+      createdAt: daysAgo(5, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
