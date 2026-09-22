@@ -810,6 +810,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(11, 8, 5),
       updatedAt: daysAgo(10, 8, 17),
     },
+    {
+      id: 'tck-1101',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1101',
+      subject: "Nightly inventory job stalled",
+      description: "The 2am warehouse sync stopped after file 441.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-harbor',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(12, 9, 8),
+      updatedAt: daysAgo(11, 9, 20),
+    },
   ]
 
   const comments: Comment[] = [
