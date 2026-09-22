@@ -492,6 +492,17 @@ export function createSeed(): Database {
       notes: "Mobile tickets from drivers.",
       createdAt: daysAgo(5, 10, 18),
     },
+    {
+      id: 'cus-silk',
+      industry: 'Ecommerce',
+      plan: 'Growth',
+      name: "Maya Bose",
+      email: 'maya.b@silkcommerce.com',
+      company: "Silk Commerce",
+      phone: '917-555-0141',
+      notes: "Checkout webhooks.",
+      createdAt: daysAgo(4, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
