@@ -514,6 +514,17 @@ export function createSeed(): Database {
       notes: "SSO for 400 employees.",
       createdAt: daysAgo(3, 10, 18),
     },
+    {
+      id: 'cus-otter',
+      industry: 'Analytics',
+      plan: 'Starter',
+      name: "Grace Lin",
+      email: 'grace@otteranalytics.io',
+      company: "Otter Analytics",
+      phone: '415-555-0135',
+      notes: "Looker embeds.",
+      createdAt: daysAgo(2, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
