@@ -796,6 +796,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(9, 12, 47),
       updatedAt: daysAgo(8, 9, 5),
     },
+    {
+      id: 'tck-1100',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1100',
+      subject: "Cannot reset MFA after phone swap",
+      description: "User swapped SIMs and backup codes were never generated.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-atlas',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(11, 8, 5),
+      updatedAt: daysAgo(10, 8, 17),
+    },
   ]
 
   const comments: Comment[] = [
