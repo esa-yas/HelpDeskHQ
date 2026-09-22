@@ -503,6 +503,17 @@ export function createSeed(): Database {
       notes: "Checkout webhooks.",
       createdAt: daysAgo(4, 10, 18),
     },
+    {
+      id: 'cus-beacon',
+      industry: 'HR Tech',
+      plan: 'Enterprise',
+      name: "Jonah Reed",
+      email: 'jonah@beaconhr.com',
+      company: "Beacon HR",
+      phone: '267-555-0186',
+      notes: "SSO for 400 employees.",
+      createdAt: daysAgo(3, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
