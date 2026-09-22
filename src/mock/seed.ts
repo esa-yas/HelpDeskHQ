@@ -470,6 +470,17 @@ export function createSeed(): Database {
       notes: "Nonprofit billing.",
       createdAt: daysAgo(7, 10, 18),
     },
+    {
+      id: 'cus-forge',
+      industry: 'Manufacturing',
+      plan: 'Growth',
+      name: "Priya Nair",
+      email: 'priya.n@forgehardware.com',
+      company: "Forge Hardware",
+      phone: '313-555-0126',
+      notes: "SKU catalog issues.",
+      createdAt: daysAgo(6, 10, 18),
+    },
   ]
 
   const tickets: Ticket[] = [
