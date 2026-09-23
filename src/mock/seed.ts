@@ -866,6 +866,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(15, 12, 17),
       updatedAt: daysAgo(14, 12, 29),
     },
+    {
+      id: 'tck-1105',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1105',
+      subject: "Teacher roster CSV rejects UTF-8 names",
+      description: "Rows with accented names bounce with a generic 400.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-meadow',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(16, 13, 20),
+      updatedAt: daysAgo(15, 13, 32),
+    },
   ]
 
   const comments: Comment[] = [
