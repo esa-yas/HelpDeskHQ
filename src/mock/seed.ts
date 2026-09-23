@@ -880,6 +880,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(16, 13, 20),
       updatedAt: daysAgo(15, 13, 32),
     },
+    {
+      id: 'tck-1106',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1106',
+      subject: "Outage banner still showing",
+      description: "Banner dismissed in admin but kiosks still show it.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-oak',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(17, 14, 23),
+      updatedAt: daysAgo(16, 14, 35),
+    },
   ]
 
   const comments: Comment[] = [
