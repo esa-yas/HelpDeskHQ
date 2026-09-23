@@ -838,6 +838,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(13, 10, 11),
       updatedAt: daysAgo(12, 10, 23),
     },
+    {
+      id: 'tck-1103',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1103',
+      subject: "Promo code stacking on checkout",
+      description: "STACK20 applies twice when a gift card is also used.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-ripple',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(14, 11, 14),
+      updatedAt: daysAgo(13, 11, 26),
+    },
   ]
 
   const comments: Comment[] = [
