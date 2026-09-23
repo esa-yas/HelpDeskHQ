@@ -894,6 +894,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(17, 14, 23),
       updatedAt: daysAgo(16, 14, 35),
     },
+    {
+      id: 'tck-1107',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1107',
+      subject: "Need SCIM for contractor org unit",
+      description: "Contractors should sync into a read-only group.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-pinnacle',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(18, 15, 26),
+      updatedAt: daysAgo(17, 15, 38),
+    },
   ]
 
   const comments: Comment[] = [
