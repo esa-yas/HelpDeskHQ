@@ -908,6 +908,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(18, 15, 26),
       updatedAt: daysAgo(17, 15, 38),
     },
+    {
+      id: 'tck-1108',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1108',
+      subject: "Map tiles blank on iPad",
+      description: "Field techs see a grey map after the iOS update.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-nimbus',
+      assigneeId: 'usr-harper',
+      createdAt: daysAgo(19, 16, 29),
+      updatedAt: daysAgo(18, 16, 41),
+    },
   ]
 
   const comments: Comment[] = [
