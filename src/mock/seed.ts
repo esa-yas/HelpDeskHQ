@@ -852,6 +852,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(14, 11, 14),
       updatedAt: daysAgo(13, 11, 26),
     },
+    {
+      id: 'tck-1104',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1104',
+      subject: "Webhook signature mismatch",
+      description: "v1 signatures fail after rotating the endpoint secret.",
+      status: 'pending',
+      priority: 'urgent',
+      customerId: 'cus-vesper',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(15, 12, 17),
+      updatedAt: daysAgo(14, 12, 29),
+    },
   ]
 
   const comments: Comment[] = [
