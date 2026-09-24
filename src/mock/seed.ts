@@ -978,6 +978,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(23, 11, 41),
       updatedAt: daysAgo(22, 11, 53),
     },
+    {
+      id: 'tck-1113',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1113',
+      subject: "Pop-up store iPad login loop",
+      description: "Shared PIN users bounce after 15 minutes idle.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-pine',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(24, 12, 44),
+      updatedAt: daysAgo(23, 12, 56),
+    },
   ]
 
   const comments: Comment[] = [
