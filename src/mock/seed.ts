@@ -992,6 +992,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(24, 12, 44),
       updatedAt: daysAgo(23, 12, 56),
     },
+    {
+      id: 'tck-1114',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1114',
+      subject: "Hold baggage API timeout",
+      description: "PNRs with 4+ extra bags 504 after 12s.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-orbit',
+      assigneeId: 'usr-rowan',
+      createdAt: daysAgo(25, 13, 47),
+      updatedAt: daysAgo(24, 13, 59),
+    },
   ]
 
   const comments: Comment[] = [
