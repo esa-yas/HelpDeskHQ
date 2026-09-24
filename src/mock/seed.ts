@@ -922,6 +922,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(19, 16, 29),
       updatedAt: daysAgo(18, 16, 41),
     },
+    {
+      id: 'tck-1109',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1109',
+      subject: "Double charge on seat expansion",
+      description: "Invoice 8841 billed the same 12 seats twice.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-hearth',
+      assigneeId: 'usr-sasha',
+      createdAt: daysAgo(20, 8, 32),
+      updatedAt: daysAgo(19, 8, 44),
+    },
   ]
 
   const comments: Comment[] = [
