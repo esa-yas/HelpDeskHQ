@@ -964,6 +964,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(22, 10, 38),
       updatedAt: daysAgo(21, 10, 50),
     },
+    {
+      id: 'tck-1112',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1112',
+      subject: "ACH return codes not mapped",
+      description: "R09 is landing in the unknown bucket.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-sable',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(23, 11, 41),
+      updatedAt: daysAgo(22, 11, 53),
+    },
   ]
 
   const comments: Comment[] = [
