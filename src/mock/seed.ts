@@ -1006,6 +1006,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(25, 13, 47),
       updatedAt: daysAgo(24, 13, 59),
     },
+    {
+      id: 'tck-1115',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1115',
+      subject: "Lease PDF missing signature block",
+      description: "Generated docs skip page 3 on Safari.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-brick',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(26, 14, 50),
+      updatedAt: daysAgo(25, 14, 2),
+    },
   ]
 
   const comments: Comment[] = [
