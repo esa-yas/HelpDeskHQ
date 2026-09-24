@@ -936,6 +936,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(20, 8, 32),
       updatedAt: daysAgo(19, 8, 44),
     },
+    {
+      id: 'tck-1110',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1110',
+      subject: "Brand font not loading in editor",
+      description: "Gotham Book 404s from the CDN in EU region.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-quartz',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(21, 9, 35),
+      updatedAt: daysAgo(20, 9, 47),
+    },
   ]
 
   const comments: Comment[] = [
