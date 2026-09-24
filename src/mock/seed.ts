@@ -950,6 +950,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(21, 9, 35),
       updatedAt: daysAgo(20, 9, 47),
     },
+    {
+      id: 'tck-1111',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1111',
+      subject: "GPU quota request for eval cluster",
+      description: "Need 8 more A100s through the end of the month.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-harbor2',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(22, 10, 38),
+      updatedAt: daysAgo(21, 10, 50),
+    },
   ]
 
   const comments: Comment[] = [
