@@ -1062,6 +1062,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(29, 8, 9),
       updatedAt: daysAgo(28, 8, 21),
     },
+    {
+      id: 'tck-1119',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1119',
+      subject: "Patient portal language pack",
+      description: "Need Spanish strings for the intake form.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-kite',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(30, 9, 12),
+      updatedAt: daysAgo(29, 9, 24),
+    },
   ]
 
   const comments: Comment[] = [
