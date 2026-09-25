@@ -1076,6 +1076,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(30, 9, 12),
       updatedAt: daysAgo(29, 9, 24),
     },
+    {
+      id: 'tck-1120',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1120',
+      subject: "Live caption delay on premiere",
+      description: "Captions lag 8\u201312 seconds on the 4K stream.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-amber',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(11, 10, 15),
+      updatedAt: daysAgo(10, 10, 27),
+    },
   ]
 
   const comments: Comment[] = [
