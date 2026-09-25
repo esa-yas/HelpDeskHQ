@@ -1104,6 +1104,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(12, 11, 18),
       updatedAt: daysAgo(11, 11, 30),
     },
+    {
+      id: 'tck-1122',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1122',
+      subject: "Donation receipt missing EIN",
+      description: "Year-end receipts dropped the tax id line.",
+      status: 'resolved',
+      priority: 'medium',
+      customerId: 'cus-willow',
+      assigneeId: 'usr-rowan',
+      createdAt: daysAgo(13, 12, 21),
+      updatedAt: daysAgo(12, 12, 33),
+    },
   ]
 
   const comments: Comment[] = [
