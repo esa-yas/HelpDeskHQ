@@ -1020,6 +1020,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(26, 14, 50),
       updatedAt: daysAgo(25, 14, 2),
     },
+    {
+      id: 'tck-1116',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1116',
+      subject: "Usage meter drifted overnight",
+      description: "Reported 18% more events than warehouse.",
+      status: 'open',
+      priority: 'urgent',
+      customerId: 'cus-pulse',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(27, 15, 53),
+      updatedAt: daysAgo(26, 15, 5),
+    },
   ]
 
   const comments: Comment[] = [
