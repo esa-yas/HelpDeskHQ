@@ -1034,6 +1034,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(27, 15, 53),
       updatedAt: daysAgo(26, 15, 5),
     },
+    {
+      id: 'tck-1117',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1117',
+      subject: "Cold storage door sensor offline",
+      description: "Sensor 12 last seen 9 hours ago.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-cinder',
+      assigneeId: 'usr-harper',
+      createdAt: daysAgo(28, 16, 6),
+      updatedAt: daysAgo(27, 16, 18),
+    },
   ]
 
   const comments: Comment[] = [
