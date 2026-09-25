@@ -1090,6 +1090,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(11, 10, 15),
       updatedAt: daysAgo(10, 10, 27),
     },
+    {
+      id: 'tck-1121',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1121',
+      subject: "Chargeback evidence pack empty",
+      description: "Case 2291 downloaded a 0-byte zip.",
+      status: 'pending',
+      priority: 'urgent',
+      customerId: 'cus-drift',
+      assigneeId: 'usr-sasha',
+      createdAt: daysAgo(12, 11, 18),
+      updatedAt: daysAgo(11, 11, 30),
+    },
   ]
 
   const comments: Comment[] = [
