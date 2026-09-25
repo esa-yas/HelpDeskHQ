@@ -1048,6 +1048,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(28, 16, 6),
       updatedAt: daysAgo(27, 16, 18),
     },
+    {
+      id: 'tck-1118',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1118',
+      subject: "Privilege log export truncated",
+      description: "Stops at 10k rows even with the new flag.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-lumen2',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(29, 8, 9),
+      updatedAt: daysAgo(28, 8, 21),
+    },
   ]
 
   const comments: Comment[] = [
