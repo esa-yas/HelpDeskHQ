@@ -1118,6 +1118,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(13, 12, 21),
       updatedAt: daysAgo(12, 12, 33),
     },
+    {
+      id: 'tck-1123',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1123',
+      subject: "BOM import swapped units",
+      description: "kg and lb flipped on 140 parts.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-forge',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(14, 13, 24),
+      updatedAt: daysAgo(13, 13, 36),
+    },
   ]
 
   const comments: Comment[] = [
