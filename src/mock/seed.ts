@@ -1202,6 +1202,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(19, 9, 39),
       updatedAt: daysAgo(18, 9, 51),
     },
+    {
+      id: 'tck-1129',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1129',
+      subject: "VPN split-tunnel list outdated",
+      description: "New CDN host not in the bypass list.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-vesper',
+      assigneeId: 'usr-nate',
+      createdAt: daysAgo(20, 10, 42),
+      updatedAt: daysAgo(19, 10, 54),
+    },
   ]
 
   const comments: Comment[] = [
