@@ -1174,6 +1174,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(17, 16, 33),
       updatedAt: daysAgo(16, 16, 45),
     },
+    {
+      id: 'tck-1127',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1127',
+      subject: "Embedded dashboard filter reset",
+      description: "Quarter filter clears on drill-through.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-otter',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(18, 8, 36),
+      updatedAt: daysAgo(17, 8, 48),
+    },
   ]
 
   const comments: Comment[] = [
