@@ -1146,6 +1146,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(15, 14, 27),
       updatedAt: daysAgo(14, 14, 39),
     },
+    {
+      id: 'tck-1125',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1125',
+      subject: "Cart abandoned webhook delayed",
+      description: "Events arriving 20\u201340 minutes late.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-silk',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(16, 15, 30),
+      updatedAt: daysAgo(15, 15, 42),
+    },
   ]
 
   const comments: Comment[] = [
