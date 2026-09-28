@@ -1160,6 +1160,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(16, 15, 30),
       updatedAt: daysAgo(15, 15, 42),
     },
+    {
+      id: 'tck-1126',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1126',
+      subject: "IdP metadata expired",
+      description: "SSO cert lapses Friday. Need rotation steps.",
+      status: 'open',
+      priority: 'urgent',
+      customerId: 'cus-beacon',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(17, 16, 33),
+      updatedAt: daysAgo(16, 16, 45),
+    },
   ]
 
   const comments: Comment[] = [
