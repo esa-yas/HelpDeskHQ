@@ -1132,6 +1132,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(14, 13, 24),
       updatedAt: daysAgo(13, 13, 36),
     },
+    {
+      id: 'tck-1124',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1124',
+      subject: "Driver app GPS drift",
+      description: "Routes jump 300m on Android 15 devices.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-canyon',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(15, 14, 27),
+      updatedAt: daysAgo(14, 14, 39),
+    },
   ]
 
   const comments: Comment[] = [
