@@ -1188,6 +1188,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(18, 8, 36),
       updatedAt: daysAgo(17, 8, 48),
     },
+    {
+      id: 'tck-1128',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1128',
+      subject: "Shared inbox signatures overwritten",
+      description: "Agent signatures revert after publish.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-northstar',
+      assigneeId: 'usr-gwen',
+      createdAt: daysAgo(19, 9, 39),
+      updatedAt: daysAgo(18, 9, 51),
+    },
   ]
 
   const comments: Comment[] = [
