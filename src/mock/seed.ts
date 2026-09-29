@@ -1216,6 +1216,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(20, 10, 42),
       updatedAt: daysAgo(19, 10, 54),
     },
+    {
+      id: 'tck-1130',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1130',
+      subject: "Survey thank-you page 404",
+      description: "Post-CSAT link hits a retired path.",
+      status: 'closed',
+      priority: 'low',
+      customerId: 'cus-brightline',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(21, 11, 45),
+      updatedAt: daysAgo(20, 11, 57),
+    },
   ]
 
   const comments: Comment[] = [
