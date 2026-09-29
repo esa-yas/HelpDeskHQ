@@ -1272,6 +1272,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(24, 14, 54),
       updatedAt: daysAgo(23, 14, 6),
     },
+    {
+      id: 'tck-1134',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1134',
+      subject: "Rate card PDF branding",
+      description: "Old logo still appears in the footer.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-quartz',
+      assigneeId: 'usr-gwen',
+      createdAt: daysAgo(25, 15, 7),
+      updatedAt: daysAgo(24, 15, 19),
+    },
   ]
 
   const comments: Comment[] = [
