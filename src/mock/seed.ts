@@ -1258,6 +1258,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(23, 13, 51),
       updatedAt: daysAgo(22, 13, 3),
     },
+    {
+      id: 'tck-1133',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1133',
+      subject: "Calendar sync duplicates events",
+      description: "Google sync creates two copies of holds.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-meadow',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(24, 14, 54),
+      updatedAt: daysAgo(23, 14, 6),
+    },
   ]
 
   const comments: Comment[] = [
