@@ -1244,6 +1244,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(22, 12, 48),
       updatedAt: daysAgo(21, 12, 0),
     },
+    {
+      id: 'tck-1132',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1132',
+      subject: "Scanner firmware rollback",
+      description: "4.3 devices fail pairing; want 4.2.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-harbor',
+      assigneeId: 'usr-harper',
+      createdAt: daysAgo(23, 13, 51),
+      updatedAt: daysAgo(22, 13, 3),
+    },
   ]
 
   const comments: Comment[] = [
