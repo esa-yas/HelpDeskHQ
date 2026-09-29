@@ -1300,6 +1300,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(26, 16, 10),
       updatedAt: daysAgo(25, 16, 22),
     },
+    {
+      id: 'tck-1136',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1136',
+      subject: "Classroom device lost MDM",
+      description: "12 iPads dropped supervision overnight.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-meadow',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(27, 8, 13),
+      updatedAt: daysAgo(26, 8, 25),
+    },
   ]
 
   const comments: Comment[] = [
