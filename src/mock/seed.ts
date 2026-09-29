@@ -1286,6 +1286,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(25, 15, 7),
       updatedAt: daysAgo(24, 15, 19),
     },
+    {
+      id: 'tck-1135',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1135',
+      subject: "Failover runbook outdated",
+      description: "Step 4 still mentions the retired bastion.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-cobalt',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(26, 16, 10),
+      updatedAt: daysAgo(25, 16, 22),
+    },
   ]
 
   const comments: Comment[] = [
