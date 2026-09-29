@@ -1230,6 +1230,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(21, 11, 45),
       updatedAt: daysAgo(20, 11, 57),
     },
+    {
+      id: 'tck-1131',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1131',
+      subject: "Need data residency in Frankfurt",
+      description: "Legal asked for EU-only processing.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-pinnacle',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(22, 12, 48),
+      updatedAt: daysAgo(21, 12, 0),
+    },
   ]
 
   const comments: Comment[] = [
