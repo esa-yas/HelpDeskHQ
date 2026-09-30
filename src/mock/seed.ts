@@ -1328,6 +1328,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(28, 9, 16),
       updatedAt: daysAgo(27, 9, 28),
     },
+    {
+      id: 'tck-1138',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1138',
+      subject: "After-hours voicemail full",
+      description: "Support line mailbox at capacity.",
+      status: 'pending',
+      priority: 'low',
+      customerId: 'cus-oak',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(29, 10, 19),
+      updatedAt: daysAgo(28, 10, 31),
+    },
   ]
 
   const comments: Comment[] = [
