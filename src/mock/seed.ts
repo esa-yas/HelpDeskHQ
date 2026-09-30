@@ -1370,6 +1370,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(11, 12, 25),
       updatedAt: daysAgo(10, 12, 37),
     },
+    {
+      id: 'tck-1141',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1141',
+      subject: "Return label QR unreadable",
+      description: "Thermal printer density too light.",
+      status: 'resolved',
+      priority: 'medium',
+      customerId: 'cus-ripple',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(12, 13, 28),
+      updatedAt: daysAgo(11, 13, 40),
+    },
   ]
 
   const comments: Comment[] = [
