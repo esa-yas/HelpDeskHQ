@@ -1314,6 +1314,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(27, 8, 13),
       updatedAt: daysAgo(26, 8, 25),
     },
+    {
+      id: 'tck-1137',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1137',
+      subject: "Search synonyms not applying",
+      description: "\u201cinvoice\u201d does not match \u201cbill\u201d.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-hearth',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(28, 9, 16),
+      updatedAt: daysAgo(27, 9, 28),
+    },
   ]
 
   const comments: Comment[] = [
