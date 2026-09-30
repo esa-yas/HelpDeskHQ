@@ -1384,6 +1384,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(12, 13, 28),
       updatedAt: daysAgo(11, 13, 40),
     },
+    {
+      id: 'tck-1142',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1142',
+      subject: "Need custom retention 7 years",
+      description: "Finance asked to freeze ledger exports.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-sable',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(13, 14, 31),
+      updatedAt: daysAgo(12, 14, 43),
+    },
   ]
 
   const comments: Comment[] = [
