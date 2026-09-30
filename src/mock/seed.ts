@@ -1356,6 +1356,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(30, 11, 22),
       updatedAt: daysAgo(29, 11, 34),
     },
+    {
+      id: 'tck-1140',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1140',
+      subject: "Feature flag stuck for beta cohort",
+      description: "new-nav remains off for 30 named accounts.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-pulse',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(11, 12, 25),
+      updatedAt: daysAgo(10, 12, 37),
+    },
   ]
 
   const comments: Comment[] = [
