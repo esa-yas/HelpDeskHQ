@@ -1398,6 +1398,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(13, 14, 31),
       updatedAt: daysAgo(12, 14, 43),
     },
+    {
+      id: 'tck-1143',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1143',
+      subject: "Mobile push quiet hours ignored",
+      description: "Alerts still fire between 1\u20135am local.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-kite',
+      assigneeId: 'usr-harper',
+      createdAt: daysAgo(14, 15, 34),
+      updatedAt: daysAgo(13, 15, 46),
+    },
   ]
 
   const comments: Comment[] = [
