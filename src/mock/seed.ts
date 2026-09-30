@@ -1342,6 +1342,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(29, 10, 19),
       updatedAt: daysAgo(28, 10, 31),
     },
+    {
+      id: 'tck-1139',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1139',
+      subject: "Contract addendum not in vault",
+      description: "Q3 amendment missing from the files tab.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-atlas',
+      assigneeId: 'usr-sasha',
+      createdAt: daysAgo(30, 11, 22),
+      updatedAt: daysAgo(29, 11, 34),
+    },
   ]
 
   const comments: Comment[] = [
