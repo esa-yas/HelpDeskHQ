@@ -1454,6 +1454,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(17, 9, 43),
       updatedAt: daysAgo(16, 9, 55),
     },
+    {
+      id: 'tck-1147',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1147',
+      subject: "Duplicate vendor records after merge",
+      description: "Acme and ACME Inc both remain searchable.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-forge',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(18, 10, 46),
+      updatedAt: daysAgo(17, 10, 58),
+    },
   ]
 
   const comments: Comment[] = [
