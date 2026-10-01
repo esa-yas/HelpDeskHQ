@@ -1412,6 +1412,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(14, 15, 34),
       updatedAt: daysAgo(13, 15, 46),
     },
+    {
+      id: 'tck-1144',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1144',
+      subject: "SSO Just-in-Time provision skips title",
+      description: "New users land with a blank job title.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-beacon',
+      assigneeId: 'usr-rowan',
+      createdAt: daysAgo(15, 16, 37),
+      updatedAt: daysAgo(14, 16, 49),
+    },
   ]
 
   const comments: Comment[] = [
