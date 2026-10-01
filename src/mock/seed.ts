@@ -1482,6 +1482,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(19, 11, 49),
       updatedAt: daysAgo(18, 11, 1),
     },
+    {
+      id: 'tck-1149',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1149',
+      subject: "Chat widget covers the CTA",
+      description: "Mobile web hides \u201cBook demo\u201d on iPhone SE.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-orbit',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(20, 12, 52),
+      updatedAt: daysAgo(19, 12, 4),
+    },
   ]
 
   const comments: Comment[] = [
