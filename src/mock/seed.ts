@@ -1440,6 +1440,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(16, 8, 40),
       updatedAt: daysAgo(15, 8, 52),
     },
+    {
+      id: 'tck-1146',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1146',
+      subject: "Partner API sandbox reset",
+      description: "Please wipe and reseed partner-17.",
+      status: 'closed',
+      priority: 'low',
+      customerId: 'cus-nimbus',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(17, 9, 43),
+      updatedAt: daysAgo(16, 9, 55),
+    },
   ]
 
   const comments: Comment[] = [
