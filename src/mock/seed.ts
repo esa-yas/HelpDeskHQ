@@ -1496,6 +1496,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(20, 12, 52),
       updatedAt: daysAgo(19, 12, 4),
     },
+    {
+      id: 'tck-1150',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1150',
+      subject: "Need IP allow list for printers",
+      description: "Office WAN NAT changed last night.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-brick',
+      assigneeId: 'usr-gwen',
+      createdAt: daysAgo(21, 13, 5),
+      updatedAt: daysAgo(20, 13, 17),
+    },
   ]
 
   const comments: Comment[] = [
