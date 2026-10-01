@@ -1468,6 +1468,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(18, 10, 46),
       updatedAt: daysAgo(17, 10, 58),
     },
+    {
+      id: 'tck-1148',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1148',
+      subject: "Board packet missing appendix C",
+      description: "Weekly export drops the last PDF.",
+      status: 'pending',
+      priority: 'low',
+      customerId: 'cus-willow',
+      assigneeId: 'usr-devon',
+      createdAt: daysAgo(19, 11, 49),
+      updatedAt: daysAgo(18, 11, 1),
+    },
   ]
 
   const comments: Comment[] = [
