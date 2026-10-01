@@ -1426,6 +1426,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(15, 16, 37),
       updatedAt: daysAgo(14, 16, 49),
     },
+    {
+      id: 'tck-1145',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1145',
+      subject: "Warehouse zone map rotated",
+      description: "Aisle labels off by 90 degrees after CAD import.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-cinder',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(16, 8, 40),
+      updatedAt: daysAgo(15, 8, 52),
+    },
   ]
 
   const comments: Comment[] = [
