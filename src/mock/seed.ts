@@ -1552,6 +1552,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(24, 16, 14),
       updatedAt: daysAgo(23, 16, 26),
     },
+    {
+      id: 'tck-1154',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1154',
+      subject: "PCI questionnaire stale answers",
+      description: "SAQ still references TLS 1.1.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-drift',
+      assigneeId: 'usr-nate',
+      createdAt: daysAgo(25, 8, 17),
+      updatedAt: daysAgo(24, 8, 29),
+    },
   ]
 
   const comments: Comment[] = [
