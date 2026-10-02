@@ -1510,6 +1510,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(21, 13, 5),
       updatedAt: daysAgo(20, 13, 17),
     },
+    {
+      id: 'tck-1151',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1151',
+      subject: "Trial conversion banner copy",
+      description: "Legal wants the refund sentence removed.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-otter',
+      assigneeId: 'usr-sasha',
+      createdAt: daysAgo(22, 14, 8),
+      updatedAt: daysAgo(21, 14, 20),
+    },
   ]
 
   const comments: Comment[] = [
