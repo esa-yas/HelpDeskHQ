@@ -1580,6 +1580,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(26, 9, 20),
       updatedAt: daysAgo(25, 9, 32),
     },
+    {
+      id: 'tck-1156',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1156',
+      subject: "Accessibility contrast on tags",
+      description: "Yellow chips fail WCAG on the cream theme.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-quartz',
+      assigneeId: 'usr-gwen',
+      createdAt: daysAgo(27, 10, 23),
+      updatedAt: daysAgo(26, 10, 35),
+    },
   ]
 
   const comments: Comment[] = [
