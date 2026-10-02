@@ -1524,6 +1524,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(22, 14, 8),
       updatedAt: daysAgo(21, 14, 20),
     },
+    {
+      id: 'tck-1152',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1152',
+      subject: "Shipment ETA timezone wrong",
+      description: "Displays UTC to store managers.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-pine',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(23, 15, 11),
+      updatedAt: daysAgo(22, 15, 23),
+    },
   ]
 
   const comments: Comment[] = [
