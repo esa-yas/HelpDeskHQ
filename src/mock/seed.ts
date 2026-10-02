@@ -1538,6 +1538,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(23, 15, 11),
       updatedAt: daysAgo(22, 15, 23),
     },
+    {
+      id: 'tck-1153',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1153',
+      subject: "Knowledge base search ranking",
+      description: "Oldest articles still surface first.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-northstar',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(24, 16, 14),
+      updatedAt: daysAgo(23, 16, 26),
+    },
   ]
 
   const comments: Comment[] = [
