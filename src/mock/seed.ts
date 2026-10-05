@@ -1664,6 +1664,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(12, 15, 38),
       updatedAt: daysAgo(11, 15, 50),
     },
+    {
+      id: 'tck-1162',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1162',
+      subject: "Filter chips wrap off-screen",
+      description: "Saved views with 6+ filters clip on laptop.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-pulse',
+      assigneeId: 'usr-gwen',
+      createdAt: daysAgo(13, 16, 41),
+      updatedAt: daysAgo(12, 16, 53),
+    },
   ]
 
   const comments: Comment[] = [
