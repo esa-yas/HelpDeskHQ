@@ -1636,6 +1636,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(30, 13, 32),
       updatedAt: daysAgo(29, 13, 44),
     },
+    {
+      id: 'tck-1160',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1160',
+      subject: "Customer merge lost notes",
+      description: "Notes from the secondary record vanished.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-atlas',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(11, 14, 35),
+      updatedAt: daysAgo(10, 14, 47),
+    },
   ]
 
   const comments: Comment[] = [
