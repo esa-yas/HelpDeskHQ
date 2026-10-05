@@ -1622,6 +1622,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(29, 12, 29),
       updatedAt: daysAgo(28, 12, 41),
     },
+    {
+      id: 'tck-1159',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1159',
+      subject: "Stage lights scene recall lag",
+      description: "Showroom scene takes 9s to apply.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-oak',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(30, 13, 32),
+      updatedAt: daysAgo(29, 13, 44),
+    },
   ]
 
   const comments: Comment[] = [
