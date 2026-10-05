@@ -1608,6 +1608,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(28, 11, 26),
       updatedAt: daysAgo(27, 11, 38),
     },
+    {
+      id: 'tck-1158',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1158',
+      subject: "Office 365 add-in sideload fails",
+      description: "Manifest rejected after the icon change.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-hearth',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(29, 12, 29),
+      updatedAt: daysAgo(28, 12, 41),
+    },
   ]
 
   const comments: Comment[] = [
