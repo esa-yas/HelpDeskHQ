@@ -1692,6 +1692,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(14, 8, 44),
       updatedAt: daysAgo(13, 8, 56),
     },
+    {
+      id: 'tck-1164',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1164',
+      subject: "Year-end close checklist stuck",
+      description: "Step 7 never marks complete.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-lumen2',
+      assigneeId: 'usr-sasha',
+      createdAt: daysAgo(15, 9, 47),
+      updatedAt: daysAgo(14, 9, 59),
+    },
   ]
 
   const comments: Comment[] = [
