@@ -1650,6 +1650,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(11, 14, 35),
       updatedAt: daysAgo(10, 14, 47),
     },
+    {
+      id: 'tck-1161',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1161',
+      subject: "Need HIPAA BAA countersign",
+      description: "Waiting on our countersignature PDF.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-kite',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(12, 15, 38),
+      updatedAt: daysAgo(11, 15, 50),
+    },
   ]
 
   const comments: Comment[] = [
