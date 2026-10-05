@@ -1678,6 +1678,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(13, 16, 41),
       updatedAt: daysAgo(12, 16, 53),
     },
+    {
+      id: 'tck-1163',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1163',
+      subject: "SMS opt-out not honored",
+      description: "Two users still received the digest.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-silk',
+      assigneeId: 'usr-rowan',
+      createdAt: daysAgo(14, 8, 44),
+      updatedAt: daysAgo(13, 8, 56),
+    },
   ]
 
   const comments: Comment[] = [
