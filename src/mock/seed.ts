@@ -1762,6 +1762,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(19, 13, 9),
       updatedAt: daysAgo(18, 13, 21),
     },
+    {
+      id: 'tck-1169',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1169',
+      subject: "Need custom domain on help center",
+      description: "help.sablebank.com CNAME is ready.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-sable',
+      assigneeId: 'usr-nate',
+      createdAt: daysAgo(20, 14, 12),
+      updatedAt: daysAgo(19, 14, 24),
+    },
   ]
 
   const comments: Comment[] = [
