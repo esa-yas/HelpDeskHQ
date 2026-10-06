@@ -1790,6 +1790,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(21, 15, 15),
       updatedAt: daysAgo(20, 15, 27),
     },
+    {
+      id: 'tck-1171',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1171',
+      subject: "Shift swap notifications silent",
+      description: "Managers not emailed when a swap is requested.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-canyon',
+      assigneeId: 'usr-milo',
+      createdAt: daysAgo(22, 16, 18),
+      updatedAt: daysAgo(21, 16, 30),
+    },
   ]
 
   const comments: Comment[] = [
