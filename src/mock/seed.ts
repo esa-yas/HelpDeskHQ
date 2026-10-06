@@ -1776,6 +1776,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(20, 14, 12),
       updatedAt: daysAgo(19, 14, 24),
     },
+    {
+      id: 'tck-1170',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1170',
+      subject: "Returns portal CAPTCHA loop",
+      description: "Customers never pass on Safari 18.",
+      status: 'pending',
+      priority: 'high',
+      customerId: 'cus-ripple',
+      assigneeId: 'usr-jordan',
+      createdAt: daysAgo(21, 15, 15),
+      updatedAt: daysAgo(20, 15, 27),
+    },
   ]
 
   const comments: Comment[] = [
