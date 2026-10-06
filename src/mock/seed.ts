@@ -1720,6 +1720,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(16, 10, 50),
       updatedAt: daysAgo(15, 10, 2),
     },
+    {
+      id: 'tck-1166',
+      channel: 'phone',
+      tags: ['inbox'],
+      number: 'TCK-1166',
+      subject: "Image OCR misreads serials",
+      description: "O vs 0 errors on 30% of scans.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-forge',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(17, 11, 53),
+      updatedAt: daysAgo(16, 11, 5),
+    },
   ]
 
   const comments: Comment[] = [
