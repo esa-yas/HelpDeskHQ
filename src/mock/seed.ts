@@ -1734,6 +1734,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(17, 11, 53),
       updatedAt: daysAgo(16, 11, 5),
     },
+    {
+      id: 'tck-1167',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1167',
+      subject: "Partner portal invite expired",
+      description: "Link dies in 12h; they need 72h.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-nimbus',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(18, 12, 6),
+      updatedAt: daysAgo(17, 12, 18),
+    },
   ]
 
   const comments: Comment[] = [
