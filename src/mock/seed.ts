@@ -1706,6 +1706,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(15, 9, 47),
       updatedAt: daysAgo(14, 9, 59),
     },
+    {
+      id: 'tck-1165',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1165',
+      subject: "Need weekend on-call calendar",
+      description: "ICS feed 404s for the support rotation.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-fieldwork',
+      assigneeId: 'usr-harper',
+      createdAt: daysAgo(16, 10, 50),
+      updatedAt: daysAgo(15, 10, 2),
+    },
   ]
 
   const comments: Comment[] = [
