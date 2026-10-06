@@ -1748,6 +1748,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(18, 12, 6),
       updatedAt: daysAgo(17, 12, 18),
     },
+    {
+      id: 'tck-1168',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1168',
+      subject: "Dashboard tile shows stale ARR",
+      description: "Number frozen since Tuesday deploy.",
+      status: 'open',
+      priority: 'high',
+      customerId: 'cus-otter',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(19, 13, 9),
+      updatedAt: daysAgo(18, 13, 21),
+    },
   ]
 
   const comments: Comment[] = [
