@@ -1860,6 +1860,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(26, 11, 30),
       updatedAt: daysAgo(25, 11, 42),
     },
+    {
+      id: 'tck-1176',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1176',
+      subject: "Need data dump for departing admin",
+      description: "Export tickets they touched in 90 days.",
+      status: 'open',
+      priority: 'medium',
+      customerId: 'cus-beacon',
+      assigneeId: 'usr-maya',
+      createdAt: daysAgo(27, 12, 33),
+      updatedAt: daysAgo(26, 12, 45),
+    },
   ]
 
   const comments: Comment[] = [
