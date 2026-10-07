@@ -1804,6 +1804,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(22, 16, 18),
       updatedAt: daysAgo(21, 16, 30),
     },
+    {
+      id: 'tck-1172',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1172',
+      subject: "Contract PDF accessibility tags",
+      description: "Screen readers skip the fee table.",
+      status: 'open',
+      priority: 'low',
+      customerId: 'cus-pinnacle',
+      assigneeId: 'usr-devon',
+      createdAt: daysAgo(23, 8, 21),
+      updatedAt: daysAgo(22, 8, 33),
+    },
   ]
 
   const comments: Comment[] = [
