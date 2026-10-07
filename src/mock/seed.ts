@@ -1846,6 +1846,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(25, 10, 27),
       updatedAt: daysAgo(24, 10, 39),
     },
+    {
+      id: 'tck-1175',
+      channel: 'chat',
+      tags: ['inbox'],
+      number: 'TCK-1175',
+      subject: "Gift card balance API 429",
+      description: "Holiday preview traffic is already high.",
+      status: 'pending',
+      priority: 'medium',
+      customerId: 'cus-pine',
+      assigneeId: 'usr-rowan',
+      createdAt: daysAgo(26, 11, 30),
+      updatedAt: daysAgo(25, 11, 42),
+    },
   ]
 
   const comments: Comment[] = [
