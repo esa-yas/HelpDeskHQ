@@ -1818,6 +1818,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(23, 8, 21),
       updatedAt: daysAgo(22, 8, 33),
     },
+    {
+      id: 'tck-1173',
+      channel: 'portal',
+      tags: ['inbox'],
+      number: 'TCK-1173',
+      subject: "Need extra sandbox for training",
+      description: "New-hire class on Monday, 24 seats.",
+      status: 'closed',
+      priority: 'low',
+      customerId: 'cus-lumen',
+      assigneeId: 'usr-casey',
+      createdAt: daysAgo(24, 9, 24),
+      updatedAt: daysAgo(23, 9, 36),
+    },
   ]
 
   const comments: Comment[] = [
