@@ -1832,6 +1832,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(24, 9, 24),
       updatedAt: daysAgo(23, 9, 36),
     },
+    {
+      id: 'tck-1174',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1174',
+      subject: "Alert storm after probe change",
+      description: "400 identical \u201cdisk warn\u201d events.",
+      status: 'open',
+      priority: 'urgent',
+      customerId: 'cus-cobalt',
+      assigneeId: 'usr-alex',
+      createdAt: daysAgo(25, 10, 27),
+      updatedAt: daysAgo(24, 10, 39),
+    },
   ]
 
   const comments: Comment[] = [
