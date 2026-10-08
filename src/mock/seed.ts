@@ -1902,6 +1902,20 @@ export function createSeed(): Database {
       createdAt: daysAgo(29, 14, 39),
       updatedAt: daysAgo(28, 14, 51),
     },
+    {
+      id: 'tck-1179',
+      channel: 'email',
+      tags: ['inbox'],
+      number: 'TCK-1179',
+      subject: "Need SOC2 report in vault",
+      description: "Auditor asked for the latest PDF.",
+      status: 'resolved',
+      priority: 'low',
+      customerId: 'cus-vesper',
+      assigneeId: 'usr-nate',
+      createdAt: daysAgo(30, 15, 42),
+      updatedAt: daysAgo(29, 15, 54),
+    },
   ]
 
   const comments: Comment[] = [
