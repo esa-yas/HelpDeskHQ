@@ -2017,6 +2017,13 @@ export function createSeed(): Database {
       body: "Refunded the duplicate seats pending billing confirmation.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-15',
+      ticketId: 'tck-1116',
+      authorId: 'usr-jordan',
+      body: "Safari-only; Chrome prints the signature block fine.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
