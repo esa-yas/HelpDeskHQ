@@ -1989,6 +1989,13 @@ export function createSeed(): Database {
       body: "Asked them for a screenshot of the authenticator screen.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-11',
+      ticketId: 'tck-1101',
+      authorId: 'usr-casey',
+      body: "Warehouse said the file is sitting in the failed/ folder.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
