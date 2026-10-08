@@ -2010,6 +2010,13 @@ export function createSeed(): Database {
       body: "Legal wants this in the private channel, not the shared one.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-14',
+      ticketId: 'tck-1112',
+      authorId: 'usr-sasha',
+      body: "Refunded the duplicate seats pending billing confirmation.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
