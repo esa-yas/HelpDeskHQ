@@ -1982,6 +1982,13 @@ export function createSeed(): Database {
       body: 'Crash log points at ImagePicker on iOS 18.5. Asking mobile for a hotfix branch.',
       createdAt: daysAgo(0, 8, 5),
     },
+    {
+      id: 'cmt-10',
+      ticketId: 'tck-1100',
+      authorId: 'usr-jordan',
+      body: "Asked them for a screenshot of the authenticator screen.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
