@@ -2003,6 +2003,13 @@ export function createSeed(): Database {
       body: "Signature header is using the old v0 scheme on retries.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-13',
+      ticketId: 'tck-1108',
+      authorId: 'usr-maya',
+      body: "Legal wants this in the private channel, not the shared one.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
