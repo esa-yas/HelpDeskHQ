@@ -1996,6 +1996,13 @@ export function createSeed(): Database {
       body: "Warehouse said the file is sitting in the failed/ folder.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-12',
+      ticketId: 'tck-1104',
+      authorId: 'usr-alex',
+      body: "Signature header is using the old v0 scheme on retries.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
