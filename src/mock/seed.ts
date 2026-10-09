@@ -2024,6 +2024,13 @@ export function createSeed(): Database {
       body: "Safari-only; Chrome prints the signature block fine.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-16',
+      ticketId: 'tck-1117',
+      authorId: 'usr-alex',
+      body: "Meter job overlapped with the compaction window.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
