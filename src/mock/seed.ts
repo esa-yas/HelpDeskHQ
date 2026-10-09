@@ -2031,6 +2031,13 @@ export function createSeed(): Database {
       body: "Meter job overlapped with the compaction window.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-17',
+      ticketId: 'tck-1121',
+      authorId: 'usr-jordan',
+      body: "Encoder was set to 1080 even though the player requested 4K.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
