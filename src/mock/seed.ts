@@ -2066,6 +2066,13 @@ export function createSeed(): Database {
       body: "Quiet hours used UTC instead of the user timezone.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-22',
+      ticketId: 'tck-1140',
+      authorId: 'usr-milo',
+      body: "Widget z-index fights the sticky header on small screens.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
