@@ -2038,6 +2038,13 @@ export function createSeed(): Database {
       body: "Encoder was set to 1080 even though the player requested 4K.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-18',
+      ticketId: 'tck-1122',
+      authorId: 'usr-sasha',
+      body: "Rebuilt the zip; evidence files were never attached.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
