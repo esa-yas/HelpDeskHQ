@@ -2059,6 +2059,13 @@ export function createSeed(): Database {
       body: "Flag is targeting the wrong cohort key.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-21',
+      ticketId: 'tck-1136',
+      authorId: 'usr-harper',
+      body: "Quiet hours used UTC instead of the user timezone.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
