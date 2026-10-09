@@ -2052,6 +2052,13 @@ export function createSeed(): Database {
       body: "Cert rotation is on the Friday change window.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-20',
+      ticketId: 'tck-1132',
+      authorId: 'usr-alex',
+      body: "Flag is targeting the wrong cohort key.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
