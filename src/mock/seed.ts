@@ -2045,6 +2045,13 @@ export function createSeed(): Database {
       body: "Rebuilt the zip; evidence files were never attached.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-19',
+      ticketId: 'tck-1128',
+      authorId: 'usr-maya',
+      body: "Cert rotation is on the Friday change window.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
