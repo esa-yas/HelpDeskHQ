@@ -2080,6 +2080,13 @@ export function createSeed(): Database {
       body: "Tip column was dropped in the Friday report template.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-24',
+      ticketId: 'tck-1034',
+      authorId: 'usr-jordan',
+      body: "Merge kept the wrong primary; restoring notes from backup.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
