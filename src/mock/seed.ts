@@ -2101,6 +2101,13 @@ export function createSeed(): Database {
       body: "Waiting on Okta to publish the new cert.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-27',
+      ticketId: 'tck-1041',
+      authorId: 'usr-jordan',
+      body: "Engineering reproduced on a 12k-row export.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
