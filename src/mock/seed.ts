@@ -2115,6 +2115,13 @@ export function createSeed(): Database {
       body: "Registrar TXT is visible from 1.1.1.1 now.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-29',
+      ticketId: 'tck-1109',
+      authorId: 'usr-harper',
+      body: "Tiles load if we skip the retina variant.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
