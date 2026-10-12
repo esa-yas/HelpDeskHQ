@@ -2108,6 +2108,13 @@ export function createSeed(): Database {
       body: "Engineering reproduced on a 12k-row export.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-28',
+      ticketId: 'tck-1036',
+      authorId: 'usr-casey',
+      body: "Registrar TXT is visible from 1.1.1.1 now.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
