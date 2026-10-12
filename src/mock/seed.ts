@@ -2073,6 +2073,13 @@ export function createSeed(): Database {
       body: "Widget z-index fights the sticky header on small screens.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-23',
+      ticketId: 'tck-1028',
+      authorId: 'usr-sasha',
+      body: "Tip column was dropped in the Friday report template.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
