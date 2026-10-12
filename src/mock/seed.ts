@@ -2087,6 +2087,13 @@ export function createSeed(): Database {
       body: "Merge kept the wrong primary; restoring notes from backup.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-25',
+      ticketId: 'tck-1040',
+      authorId: 'usr-alex',
+      body: "Probe interval was cut to 5s by mistake.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
