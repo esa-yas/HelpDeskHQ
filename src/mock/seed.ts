@@ -2094,6 +2094,13 @@ export function createSeed(): Database {
       body: "Probe interval was cut to 5s by mistake.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-26',
+      ticketId: 'tck-1042',
+      authorId: 'usr-alex',
+      body: "Waiting on Okta to publish the new cert.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
