@@ -2122,6 +2122,13 @@ export function createSeed(): Database {
       body: "Tiles load if we skip the retina variant.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-30',
+      ticketId: 'tck-1119',
+      authorId: 'usr-maya',
+      body: "Need a written hold before we change retention.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
