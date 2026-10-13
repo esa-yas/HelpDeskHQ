@@ -2129,6 +2129,13 @@ export function createSeed(): Database {
       body: "Need a written hold before we change retention.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-31',
+      ticketId: 'tck-1125',
+      authorId: 'usr-rowan',
+      body: "EIN is in the org profile; the template omitted it.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
