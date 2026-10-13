@@ -2164,6 +2164,13 @@ export function createSeed(): Database {
       body: "Synonym list never made it into the search analyzer.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-36',
+      ticketId: 'tck-1027',
+      authorId: 'usr-sasha',
+      body: "Addendum is in email; uploading to the vault now.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
