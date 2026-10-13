@@ -2157,6 +2157,13 @@ export function createSeed(): Database {
       body: "Signatures were publishing over the org default.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-35',
+      ticketId: 'tck-1025',
+      authorId: 'usr-jordan',
+      body: "Synonym list never made it into the search analyzer.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
