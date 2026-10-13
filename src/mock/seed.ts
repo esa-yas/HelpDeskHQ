@@ -2143,6 +2143,13 @@ export function createSeed(): Database {
       body: "Android 15 returns fused location with a huge accuracy radius.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-33',
+      ticketId: 'tck-1135',
+      authorId: 'usr-casey',
+      body: "Cold storage hub lost power during the storm.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
