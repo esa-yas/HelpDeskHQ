@@ -2136,6 +2136,13 @@ export function createSeed(): Database {
       body: "EIN is in the org profile; the template omitted it.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-32',
+      ticketId: 'tck-1127',
+      authorId: 'usr-milo',
+      body: "Android 15 returns fused location with a huge accuracy radius.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
