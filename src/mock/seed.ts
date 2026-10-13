@@ -2150,6 +2150,13 @@ export function createSeed(): Database {
       body: "Cold storage hub lost power during the storm.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-34',
+      ticketId: 'tck-1139',
+      authorId: 'usr-gwen',
+      body: "Signatures were publishing over the org default.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
