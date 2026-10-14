@@ -2185,6 +2185,13 @@ export function createSeed(): Database {
       body: "Confirmed finance@ is on the invoice CC.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-39',
+      ticketId: 'tck-1037',
+      authorId: 'usr-harper',
+      body: "Firmware 4.3 dropped the pairing characteristic.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
