@@ -2192,6 +2192,13 @@ export function createSeed(): Database {
       body: "Firmware 4.3 dropped the pairing characteristic.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-40',
+      ticketId: 'tck-1039',
+      authorId: 'usr-maya',
+      body: "Patch is in review. Shared view is unpublished.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
