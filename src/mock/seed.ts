@@ -2171,6 +2171,13 @@ export function createSeed(): Database {
       body: "Addendum is in email; uploading to the vault now.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-37',
+      ticketId: 'tck-1029',
+      authorId: 'usr-alex',
+      body: "Printer darkness set to 8; recommending 12.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
