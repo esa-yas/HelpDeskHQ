@@ -2213,6 +2213,13 @@ export function createSeed(): Database {
       body: "CSV needs a BOM for Excel on Windows.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-43',
+      ticketId: 'tck-1110',
+      authorId: 'usr-sasha',
+      body: "Waiting on the corrected invoice from billing.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
