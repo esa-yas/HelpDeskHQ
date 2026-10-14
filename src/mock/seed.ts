@@ -2206,6 +2206,13 @@ export function createSeed(): Database {
       body: "Checking whether gift cards skip the promo guard.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-42',
+      ticketId: 'tck-1105',
+      authorId: 'usr-casey',
+      body: "CSV needs a BOM for Excel on Windows.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
