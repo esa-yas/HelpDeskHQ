@@ -2178,6 +2178,13 @@ export function createSeed(): Database {
       body: "Printer darkness set to 8; recommending 12.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-38',
+      ticketId: 'tck-1033',
+      authorId: 'usr-casey',
+      body: "Confirmed finance@ is on the invoice CC.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
