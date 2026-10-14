@@ -2199,6 +2199,13 @@ export function createSeed(): Database {
       body: "Patch is in review. Shared view is unpublished.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-41',
+      ticketId: 'tck-1164',
+      authorId: 'usr-jordan',
+      body: "Checking whether gift cards skip the promo guard.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
