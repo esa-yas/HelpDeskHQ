@@ -2255,6 +2255,13 @@ export function createSeed(): Database {
       body: "Unit map was inverted in the importer.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-49',
+      ticketId: 'tck-1131',
+      authorId: 'usr-gwen',
+      body: "Oldest-first is the default until we ship relevance.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
