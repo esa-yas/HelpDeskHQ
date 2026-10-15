@@ -2227,6 +2227,13 @@ export function createSeed(): Database {
       body: "CDN cache still has the previous font hash.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-45',
+      ticketId: 'tck-1118',
+      authorId: 'usr-harper',
+      body: "Sensor battery was at 2%.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
