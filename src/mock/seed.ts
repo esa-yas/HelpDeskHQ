@@ -2241,6 +2241,13 @@ export function createSeed(): Database {
       body: "Translation pack is ready except two legal strings.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-47',
+      ticketId: 'tck-1123',
+      authorId: 'usr-devon',
+      body: "Finance reviewed the receipt template.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
