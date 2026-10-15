@@ -2234,6 +2234,13 @@ export function createSeed(): Database {
       body: "Sensor battery was at 2%.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-46',
+      ticketId: 'tck-1120',
+      authorId: 'usr-casey',
+      body: "Translation pack is ready except two legal strings.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
