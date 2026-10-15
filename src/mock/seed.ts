@@ -2248,6 +2248,13 @@ export function createSeed(): Database {
       body: "Finance reviewed the receipt template.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-48',
+      ticketId: 'tck-1126',
+      authorId: 'usr-jordan',
+      body: "Unit map was inverted in the importer.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
