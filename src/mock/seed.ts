@@ -2220,6 +2220,13 @@ export function createSeed(): Database {
       body: "Waiting on the corrected invoice from billing.",
       createdAt: daysAgo(1, 11, 20),
     },
+    {
+      id: 'cmt-44',
+      ticketId: 'tck-1113',
+      authorId: 'usr-alex',
+      body: "CDN cache still has the previous font hash.",
+      createdAt: daysAgo(1, 11, 20),
+    },
   ]
 
   const events: TimelineEvent[] = [
