@@ -2292,6 +2292,7 @@ export function createSeed(): Database {
     { id: 'evt-25', ticketId: 'tck-1125', actorId: 'usr-jordan', type: 'comment', message: 'Added a comment', createdAt: daysAgo(1, 12, 25) },
     { id: 'evt-26', ticketId: 'tck-1126', actorId: 'usr-jordan', type: 'comment', message: 'Added a comment', createdAt: daysAgo(2, 12, 26) },
     { id: 'evt-27', ticketId: 'tck-1127', actorId: 'usr-jordan', type: 'comment', message: 'Added a comment', createdAt: daysAgo(3, 12, 27) },
+    { id: 'evt-28', ticketId: 'tck-1128', actorId: 'usr-jordan', type: 'comment', message: 'Added a comment', createdAt: daysAgo(4, 12, 28) },
   ]
 
   const activities: Activity[] = [
