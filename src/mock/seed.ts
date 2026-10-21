@@ -2313,6 +2313,7 @@ export function createSeed(): Database {
     { id: 'act-8', actorId: 'usr-casey', message: 'Closed TCK-1033', createdAt: daysAgo(4, 10, 14) },
     { id: 'act-9', actorId: 'usr-maya', message: 'Created TCK-1026 · Seat invite never arrives for new analyst', createdAt: daysAgo(0, 15, 46) },
     { id: 'act-10', actorId: 'usr-priya', message: 'Commented on TCK-1039', createdAt: daysAgo(1, 10, 18) },
+    { id: 'act-11', actorId: 'usr-jordan', message: 'Updated TCK-1111', createdAt: daysAgo(5, 13, 11) },
   ]
 
   return { users, customers, tickets, comments, events, activities }
