@@ -9,7 +9,6 @@ import { useAuth } from '../auth/AuthContext'
 import { useStore } from '../store/StoreContext'
 import type { Customer } from '../types'
 import { formatDate } from '../utils/format'
-import { formatPhone } from '../utils/phone'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { canMutate } from '../utils/roles'
 
