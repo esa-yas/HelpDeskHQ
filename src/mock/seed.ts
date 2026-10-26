@@ -2332,6 +2332,7 @@ export function createSeed(): Database {
     { id: 'act-27', actorId: 'usr-jordan', message: 'Updated TCK-1127', createdAt: daysAgo(3, 13, 27) },
     { id: 'act-28', actorId: 'usr-jordan', message: 'Updated TCK-1128', createdAt: daysAgo(4, 13, 28) },
     { id: 'act-29', actorId: 'usr-jordan', message: 'Updated TCK-1129', createdAt: daysAgo(5, 13, 29) },
+    { id: 'act-30', actorId: 'usr-jordan', message: 'Updated TCK-1130', createdAt: daysAgo(0, 13, 30) },
   ]
 
   return { users, customers, tickets, comments, events, activities }
