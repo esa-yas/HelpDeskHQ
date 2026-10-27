@@ -38,3 +38,5 @@ Data is seeded on first load and stored in `localStorage`. Clear site data in th
 ## Workspace
 
 Tickets can be filtered by status, priority, assignee, and channel, then exported to CSV. Admins manage the team; agents handle the queue; viewers can inspect without editing.
+
+Theme is stored per user and updates immediately.
