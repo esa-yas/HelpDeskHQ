@@ -118,7 +118,7 @@ export function TicketsPage() {
       {loading ? (
         <Spinner label="Loading tickets" />
       ) : visible.length === 0 ? (
-        <EmptyState title="No tickets match" body="Try clearing filters or creating a new ticket." />
+        <EmptyState title="No tickets match" body="Clear filters or create a ticket to get this view moving." />
       ) : (
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
           <table className="w-full text-left text-sm">
