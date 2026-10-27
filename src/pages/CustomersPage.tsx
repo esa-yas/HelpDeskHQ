@@ -63,7 +63,7 @@ export function CustomersPage() {
         </div>
       ) : null}
       {visible.length === 0 ? (
-        <EmptyState title="No contacts found" body="Add a company contact to start linking tickets." />
+        <EmptyState title="No contacts found" body="Add a contact so new tickets have somewhere to land." />
       ) : (
         <div className="overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
           <table className="w-full text-left text-sm">
