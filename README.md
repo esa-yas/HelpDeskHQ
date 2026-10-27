@@ -1,6 +1,6 @@
 # HelpDeskHQ
 
-Internal helpdesk for a small support team. Tickets, customers, and teammates live in the browser — there is no remote API.
+Internal helpdesk for a small support team. Tickets, customers, and teammates live in the browser.
 
 ## Setup
 
