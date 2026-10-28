@@ -7,6 +7,7 @@ import { StatusDonut } from '../components/StatusDonut'
 import { TicketsBarChart } from '../components/TicketsBarChart'
 import { dayKey, inLastDays, lastNDays } from '../utils/dates'
 import { isOpenStatus } from '../utils/status'
+import { ticketAgeHours } from '../utils/ticketAge'
 import type { TicketStatus } from '../types'
 
 export function DashboardPage() {
@@ -16,6 +17,7 @@ export function DashboardPage() {
   const pending = tickets.filter((t) => t.status === 'pending').length
   const unassigned = tickets.filter((t) => !t.assigneeId && isOpenStatus(t.status)).length
   const urgent = tickets.filter((t) => t.priority === 'urgent' && isOpenStatus(t.status)).length
+  const aging = tickets.filter((t) => isOpenStatus(t.status) && ticketAgeHours(t.createdAt) >= 48).length
   const resolvedWeek = tickets.filter((t) => t.status === 'resolved' && inLastDays(t.updatedAt, 7)).length
 
   const counts = useMemo(() => {
@@ -40,6 +42,7 @@ export function DashboardPage() {
         <KPICard label="Resolved this week" value={resolvedWeek} />
         <KPICard label="Unassigned" value={unassigned} hint="Sitting in the shared inbox" />
         <KPICard label="Urgent" value={urgent} hint="Open items that need a same-day look" />
+        <KPICard label="Aging 48h+" value={aging} hint="Open tickets older than two days" />
       </div>
       <div className="mb-6 grid gap-4 lg:grid-cols-2">
         <StatusDonut counts={counts} />
