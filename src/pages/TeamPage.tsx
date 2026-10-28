@@ -52,6 +52,7 @@ export function TeamPage() {
               <th className="px-3 py-2 font-medium">Teammate</th>
               <th className="px-3 py-2 font-medium">Role</th>
               <th className="px-3 py-2 font-medium">Open assigned</th>
+              <th className="px-3 py-2 font-medium">Timezone</th>
               <th className="px-3 py-2 font-medium" />
             </tr>
           </thead>
@@ -76,6 +77,7 @@ export function TeamPage() {
                     <div className="text-xs text-slate-400">{member.title}</div>
                   </td>
                   <td className="px-3 py-2">{openAssigned}</td>
+                  <td className="px-3 py-2 text-xs text-slate-500">{member.timezone ?? '—'}</td>
                   <td className="px-3 py-2 text-right">
                     <button
                       type="button"
