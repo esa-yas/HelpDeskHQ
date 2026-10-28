@@ -17,7 +17,7 @@ export function BulkActionBar({
 
   return (
     <div className="mb-3 flex flex-wrap items-center gap-3 rounded-lg border border-brand-200 bg-brand-50 px-3 py-2 text-sm dark:border-brand-800 dark:bg-brand-900/30">
-      <span className="font-medium text-brand-800 dark:text-brand-100">{count} selected</span>
+      <span className="font-medium text-brand-800 dark:text-brand-100">{count} selected in this view</span>
       <label className="flex items-center gap-2">
         <span className="text-xs text-slate-600 dark:text-slate-300">Assign to</span>
         <select
