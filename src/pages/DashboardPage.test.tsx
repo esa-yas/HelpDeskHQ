@@ -12,7 +12,7 @@ describe('dashboard', () => {
     expect(screen.getByText('Resolved this week')).toBeInTheDocument()
     expect(screen.getByText('Unassigned')).toBeInTheDocument()
     expect(screen.getByLabelText('Ticket status breakdown')).toBeInTheDocument()
-    expect(screen.getByText('Tickets over last 7 days')).toBeInTheDocument()
+    expect(screen.getByText('Tickets opened · last 7 days')).toBeInTheDocument()
     expect(screen.getByText('Recent activity')).toBeInTheDocument()
   })
 })
