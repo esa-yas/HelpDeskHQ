@@ -27,6 +27,7 @@ export function AgentForm({
       ...values,
       password: agent?.password ?? DEMO_PASSWORD,
       theme: agent?.theme ?? 'light',
+      timezone: values.timezone,
       notificationPrefs: agent?.notificationPrefs ?? {
         email: true,
         desktop: false,
