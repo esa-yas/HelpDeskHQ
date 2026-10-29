@@ -70,4 +70,15 @@ describe('filterTickets', () => {
     const result = filterTickets(tickets, { ...base, assigneeId: 'u1' }, customers, users)
     expect(result.map((t) => t.number)).toEqual(['TCK-1'])
   })
+
+  it('filters by channel when set', () => {
+    const withChannel = tickets.map((t, i) => ({ ...t, channel: i === 0 ? 'email' : 'chat' })) as typeof tickets
+    const result = filterTickets(
+      withChannel,
+      { ...base, channel: 'email' },
+      customers,
+      users,
+    )
+    expect(result.map((t) => t.id)).toEqual(['1'])
+  })
 })
