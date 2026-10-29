@@ -1949,6 +1949,7 @@ export function createSeed(): Database {
     },
     {
       id: 'cmt-5',
+      internal: true,
       ticketId: 'tck-1039',
       authorId: 'usr-priya',
       body: 'Flagged this for the weekly risk review. Please note time-to-contain once it’s closed.',
