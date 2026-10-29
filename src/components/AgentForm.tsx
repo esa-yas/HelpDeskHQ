@@ -16,6 +16,7 @@ export function AgentForm({
     email: agent?.email ?? '',
     role: (agent?.role ?? 'agent') as Role,
     title: agent?.title ?? 'Support Agent',
+    timezone: agent?.timezone ?? 'America/New_York',
   })
   const [saving, setSaving] = useState(false)
 
@@ -76,6 +77,14 @@ export function AgentForm({
           <option value="agent">Agent</option>
           <option value="viewer">Viewer</option>
         </select>
+      </label>
+      <label className="block">
+        <span className="mb-1 block text-sm font-medium">Timezone</span>
+        <input
+          value={values.timezone}
+          onChange={(e) => setValues({ ...values, timezone: e.target.value })}
+          className="w-full rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
+        />
       </label>
       <div className="flex justify-end gap-2">
         <button type="button" onClick={onCancel} className="rounded-md px-3 py-2 text-sm text-slate-600">
