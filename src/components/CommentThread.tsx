@@ -45,6 +45,9 @@ export function CommentThread({
                     <span className="text-xs text-slate-400">{formatDateTime(comment.createdAt)}</span>
                   </div>
                   <p className="mt-1 whitespace-pre-wrap text-sm text-slate-600 dark:text-slate-300">{comment.body}</p>
+                  {comment.internal ? (
+                    <div className="mt-1 text-[11px] font-medium uppercase tracking-wide text-amber-600">Internal</div>
+                  ) : null}
                 </div>
               </div>
             )
