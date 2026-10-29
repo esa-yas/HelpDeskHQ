@@ -11,6 +11,7 @@ import { TicketSlideOver } from '../components/TicketSlideOver'
 import { useStore } from '../store/StoreContext'
 import type { Comment, TicketStatus, TimelineEvent } from '../types'
 import { formatDateTime } from '../utils/format'
+import { ticketAgeHours } from '../utils/ticketAge'
 import { canMutate } from '../utils/roles'
 
 export function TicketDetailPage() {
@@ -147,6 +148,10 @@ export function TicketDetailPage() {
             <div>
               <dt className="text-xs text-slate-400">Updated</dt>
               <dd>{formatDateTime(ticket.updatedAt)}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-slate-400">Age</dt>
+              <dd>{Math.round(ticketAgeHours(ticket.createdAt))} hours</dd>
             </div>
           </dl>
         </div>
