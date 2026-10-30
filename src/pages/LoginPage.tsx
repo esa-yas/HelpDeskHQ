@@ -75,7 +75,7 @@ export function LoginPage() {
           </button>
         </form>
         <div className="mt-6">
-          <p className="mb-2 text-xs font-medium uppercase tracking-wide text-slate-400">Demo accounts</p>
+          <p className="mb-2 text-xs font-medium uppercase tracking-wide text-slate-400">Try a role</p>
           <div className="grid grid-cols-3 gap-2">
             {demos.map((demo) => (
               <button
