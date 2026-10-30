@@ -20,7 +20,7 @@ export function Sidebar() {
         </span>
         <div>
           <div className="text-sm font-semibold text-white">HelpDeskHQ</div>
-          <div className="text-[11px] text-slate-400">Support workspace</div>
+          <div className="text-[11px] text-slate-400">Production workspace</div>
         </div>
       </div>
       <nav className="flex flex-1 flex-col gap-1 p-3">
